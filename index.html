@@ -3,1338 +3,2331 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Iterate Tech Academy | UPSKILL 1.0 — 9-Week Practical Tech Training</title>
-  <meta name="description" content="Launch your tech career with Iterate Tech Academy's UPSKILL 1.0. A 9-week hands-on virtual training program in Data Analytics, Cybersecurity, Web3 Fundamentals, and AI Automation. Cohort starts 10 Dec. 2026." />
-  <meta name="keywords" content="Iterate Tech Academy, UPSKILL 1.0, Data Analytics training Nigeria, Cybersecurity course, Web3 Fundamentals, AI Automation, online tech bootcamp" />
-  <meta name="author" content="Iterate Tech Academy" />
-  <link rel="canonical" href="https://iteratetechacademy.xyz/" />
-
-  <!-- Open Graph / Social Media Preview -->
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://iteratetechacademy.xyz/" />
-  <meta property="og:title" content="Iterate Tech Academy | UPSKILL 1.0 — Practical Tech Training" />
-  <meta property="og:description" content="Master Data Analytics, Cybersecurity, Web3 Fundamentals, or AI Automation in 9 practical weeks. Cohort starts 10 Dec. 2026. Tuition: ₦10,200." />
-  <meta property="og:site_name" content="Iterate Tech Academy" />
-
-  <!-- Twitter / X Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:site" content="@iterate_tech" />
-  <meta name="twitter:title" content="Iterate Tech Academy | UPSKILL 1.0" />
-  <meta name="twitter:description" content="9-week intensive virtual tech cohort in Data Analytics, Cybersecurity, Web3 & AI Automation. Starts 10 Dec. 2026." />
-
-  <!-- Embedded SVG Favicon matching Iterate Tech Brand Logo -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%23522577'/%3E%3Cpolygon points='48,12 12,48 30,66 46,66 28,48 48,28' fill='%23F5A623'/%3E%3Cpolygon points='54,34 72,52 52,72 52,88 88,52 70,34' fill='%23FFFFFF'/%3E%3Cpolygon points='46,47 53,47 53,54' fill='%23F5A623'/%3E%3C/svg%3E" />
-
-  <!-- Google Fonts -->
+  <title>Iterate Tech Academy — Learn. Build. Grow.</title>
+  <!-- Inline Official Iterate Tech Academy SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2354247A'/%3E%3Cpolygon points='49,4 3,50 22.5,69.5 45.5,69.5 26,50 49,27' fill='%23F8A92C'/%3E%3Cpolygon points='51,96 97,50 77.5,30.5 54.5,30.5 74,50 51,73' fill='%23FFFFFF'/%3E%3Cpath d='M44.5 48.5 H50 V56.5 L47.6 54.1 V50.9 H46.9 Z' fill='%23F8A92C'/%3E%3C/svg%3E" />
+  <!-- Google Fonts: Space Grotesk (Architectural Display) & Inter (Editorial Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
-
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Three.js for Interactive 3D Modular Cube Cluster -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Space Grotesk"', 'sans-serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09070F',
+            charcoal: '#120E1D',
+            stone: '#F3F1FA',
+            stoneLight: '#F8F7FC',
+            royal: '#54247A',
+            royalBright: '#7C3AED',
+            royalDark: '#3B1659',
+            gold: '#F8A92C',
+            slateSoft: '#B8B0C8',
+          },
+          letterSpacing: {
+            tightest: '-0.04em',
+            tighter: '-0.03em',
+          }
+        }
+      }
+    };
+  </script>
   <style>
-    :root {
-      --purple-950: #180926;
-      --purple-900: #291040;
-      --purple-800: #3E1A5E;
-      --purple-700: #522577;
-      --purple-600: #693296;
-      --purple-100: #F3ECFA;
-      --purple-50:  #FAF7FD;
-      --gold-500:   #F5A623;
-      --gold-400:   #FFB73B;
-      --gold-100:   #FEF4E2;
-      --slate-900:  #111827;
-      --slate-700:  #374151;
-      --slate-600:  #4B5563;
-      --slate-500:  #6B7280;
-      --slate-200:  #E5E7EB;
-      --white:      #FFFFFF;
-      --radius-lg:  16px;
-      --radius-md:  12px;
-      --shadow-sm:  0 2px 8px rgba(24, 9, 38, 0.06);
-      --shadow-md:  0 10px 30px rgba(24, 9, 38, 0.08);
-      --shadow-lg:  0 20px 45px rgba(24, 9, 38, 0.16);
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    /* Base Architectural Styling & Fluid Typography */
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      color: var(--slate-900);
-      background-color: var(--white);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
+      background-color: #09070F;
+      color: #FFFFFF;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
     }
 
-    h1, h2, h3, h4 {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.2;
-      letter-spacing: -0.02em;
+    .font-display {
+      font-family: 'Space Grotesk', sans-serif;
     }
 
-    a {
-      text-decoration: none;
-      color: inherit;
+    .hero-fluid-title {
+      font-size: clamp(2.35rem, 5.2vw, 4.35rem);
+      line-height: 1.03;
     }
 
-    .container {
-      width: 100%;
-      max-width: 1160px;
-      margin: 0 auto;
-      padding: 0 20px;
+    /* Hairline Swiss Grid Borders & Elevated Dark Glass */
+    .hairline-dark {
+      border-color: rgba(255, 255, 255, 0.12);
+    }
+    .hairline-light {
+      border-color: rgba(84, 36, 122, 0.16);
+    }
+    .glass-surface {
+      background: rgba(24, 17, 41, 0.72);
+      backdrop-filter: blur(14px);
     }
 
-    /* Top Announcement Banner */
-    .top-banner {
-      background: var(--purple-950);
-      color: var(--white);
-      font-size: 0.85rem;
-      padding: 10px 16px;
-      text-align: center;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .top-banner span.badge {
-      display: inline-block;
-      background: rgba(245, 166, 35, 0.18);
-      color: var(--gold-400);
-      font-weight: 600;
-      padding: 2px 10px;
-      border-radius: 999px;
-      margin-right: 8px;
-      font-size: 0.78rem;
-    }
-
-    .top-banner a {
-      color: var(--gold-400);
-      font-weight: 600;
-      text-decoration: underline;
-      margin-left: 6px;
-    }
-
-    /* Navbar */
-    .navbar {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: rgba(255, 255, 255, 0.95);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--slate-200);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 74px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand-logo-box {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background: var(--purple-700);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      box-shadow: 0 4px 12px rgba(82, 37, 119, 0.25);
-    }
-
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .brand-name {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 800;
-      font-size: 1.12rem;
-      color: var(--purple-900);
-      line-height: 1.1;
-    }
-
-    .brand-sub {
-      font-size: 0.72rem;
-      font-weight: 600;
-      color: var(--purple-700);
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-links a {
-      font-size: 0.92rem;
-      font-weight: 500;
-      color: var(--slate-700);
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover {
-      color: var(--purple-700);
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 700;
-      font-size: 0.95rem;
-      padding: 12px 22px;
-      border-radius: 10px;
-      transition: all 0.2s ease;
-      cursor: pointer;
-      border: none;
-    }
-
-    .btn-gold {
-      background: var(--gold-500);
-      color: var(--purple-950);
-      box-shadow: 0 6px 18px rgba(245, 166, 35, 0.3);
-    }
-
-    .btn-gold:hover {
-      background: var(--gold-400);
-      transform: translateY(-1px);
-      box-shadow: 0 8px 22px rgba(245, 166, 35, 0.4);
-    }
-
-    .btn-purple {
-      background: var(--purple-700);
-      color: var(--white);
-    }
-
-    .btn-purple:hover {
-      background: var(--purple-800);
-      transform: translateY(-1px);
-    }
-
-    .btn-outline-light {
-      background: rgba(255, 255, 255, 0.08);
-      color: var(--white);
-      border: 1px solid rgba(255, 255, 255, 0.22);
-    }
-
-    .btn-outline-light:hover {
-      background: rgba(255, 255, 255, 0.16);
-    }
-
-    /* Hero Section */
-    .hero {
-      background: radial-gradient(circle at 85% 20%, #693296 0%, #3E1A5E 45%, #1D0B2E 100%);
-      color: var(--white);
-      padding: 76px 0 88px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero::before {
-      content: "";
+    /* Architectural Corner Crosshairs */
+    .crosshair::before,
+    .crosshair::after {
+      content: '+';
       position: absolute;
-      inset: 0;
-      background-image: radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px);
-      background-size: 28px 28px;
+      font-family: 'Space Grotesk', monospace;
+      font-size: 12px;
+      line-height: 1;
+      opacity: 0.45;
       pointer-events: none;
     }
+    .crosshair-tl::before { top: 8px; left: 10px; }
+    .crosshair-tr::after { top: 8px; right: 10px; }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-      position: relative;
-      z-index: 1;
+    /* Official Emblem Preloader Keyframes */
+    @keyframes logoSquareIn {
+      0% { opacity: 0; transform: scale(0.84); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes chevronLeftLock {
+      0% { opacity: 0; transform: translate(-14px, 10px); }
+      100% { opacity: 1; transform: translate(0, 0); }
+    }
+    @keyframes chevronRightLock {
+      0% { opacity: 0; transform: translate(14px, -10px); }
+      100% { opacity: 1; transform: translate(0, 0); }
+    }
+    @keyframes cornerBracketSnap {
+      0% { opacity: 0; transform: scale(0.4); }
+      70% { opacity: 1; transform: scale(1.15); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    .preloader-square {
+      animation: logoSquareIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .preloader-chev-left {
+      animation: chevronLeftLock 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;
+    }
+    .preloader-chev-right {
+      animation: chevronRightLock 0.55s cubic-bezier(0.16, 1, 0.3, 1) 0.18s both;
+    }
+    .preloader-corner-arrow {
+      transform-origin: 48px 52px;
+      animation: cornerBracketSnap 0.4s cubic-bezier(0.16, 1, 0.3, 1) 0.48s both;
     }
 
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(245, 166, 35, 0.16);
-      border: 1px solid rgba(245, 166, 35, 0.4);
-      color: var(--gold-400);
-      font-weight: 600;
-      font-size: 0.84rem;
-      padding: 6px 14px;
-      border-radius: 999px;
-      margin-bottom: 22px;
+    /* Continuous Infinite Marquee (Partners & Kinetic Bands) */
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-50%); }
     }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: var(--gold-500);
-      box-shadow: 0 0 0 4px rgba(245, 166, 35, 0.25);
-    }
-
-    .hero h1 {
-      font-size: clamp(2.15rem, 4vw, 3.35rem);
-      font-weight: 800;
-      margin-bottom: 20px;
-      color: var(--white);
-    }
-
-    .hero h1 span {
-      color: var(--gold-500);
-    }
-
-    .hero-desc {
-      font-size: 1.08rem;
-      color: rgba(255, 255, 255, 0.85);
-      max-width: 580px;
-      margin-bottom: 32px;
-    }
-
-    .hero-actions {
+    .animate-marquee-left {
       display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      margin-bottom: 36px;
+      width: max-content;
+      animation: marqueeLeft 28s linear infinite;
     }
-
-    .hero-actions .btn {
-      padding: 15px 28px;
-      font-size: 1rem;
+    .animate-marquee-left:hover {
+      animation-play-state: paused;
     }
-
-    .hero-meta-strip {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    .meta-item small {
-      display: block;
-      font-size: 0.76rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: rgba(255, 255, 255, 0.65);
-      margin-bottom: 2px;
-    }
-
-    .meta-item strong {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.05rem;
-      color: var(--white);
-    }
-
-    /* Hero Summary Card */
-    .hero-card {
-      background: rgba(255, 255, 255, 0.07);
-      backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 20px;
-      padding: 30px;
-      box-shadow: var(--shadow-lg);
-    }
-
-    .hero-card-header {
+    .animate-marquee-kinetic {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 20px;
-      padding-bottom: 16px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      width: max-content;
+      animation: marqueeLeft 22s linear infinite;
     }
 
-    .hero-card-title {
-      font-size: 1.15rem;
-      font-weight: 700;
-      color: var(--white);
+    /* Isometric SVG Signal Flow */
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -36; }
+    }
+    .iso-signal-line {
+      stroke-dasharray: 6 6;
+      animation: dashFlow 1.4s linear infinite;
+    }
+    @keyframes nodePing {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      70% { transform: scale(1.9); opacity: 0; }
+      100% { transform: scale(1.9); opacity: 0; }
+    }
+    .iso-ping {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: nodePing 2.2s cubic-bezier(0, 0, 0.2, 1) infinite;
     }
 
-    .cohort-tag {
-      background: var(--gold-500);
-      color: var(--purple-950);
-      font-weight: 800;
-      font-size: 0.75rem;
-      padding: 4px 10px;
-      border-radius: 6px;
-      text-transform: uppercase;
+    /* Scroll Reveal Utility */
+    .reveal-up {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal-up.is-visible {
+      opacity: 1;
+      transform: translateY(0);
     }
 
-    .hero-card-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      margin-bottom: 24px;
+    /* Interactive Card Lift */
+    .swiss-card {
+      transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.3s ease, background-color 0.3s ease;
     }
-
-    .hero-card-list li {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      font-size: 0.93rem;
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    .check-icon {
-      color: var(--gold-400);
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .deadline-box {
-      background: rgba(24, 9, 38, 0.55);
-      border: 1px solid rgba(245, 166, 35, 0.35);
-      border-radius: 12px;
-      padding: 14px 16px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 20px;
-    }
-
-    .deadline-box span {
-      font-size: 0.84rem;
-      color: rgba(255, 255, 255, 0.78);
-    }
-
-    .deadline-box strong {
-      color: var(--gold-400);
-      font-size: 0.95rem;
-    }
-
-    /* Section Base */
-    section {
-      padding: 80px 0;
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 680px;
-      margin: 0 auto 52px;
-    }
-
-    .section-eyebrow {
-      display: inline-block;
-      color: var(--purple-700);
-      background: var(--purple-100);
-      font-weight: 700;
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 5px 14px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-
-    .section-header h2 {
-      font-size: clamp(1.75rem, 3vw, 2.45rem);
-      font-weight: 800;
-      color: var(--purple-950);
-      margin-bottom: 14px;
-    }
-
-    .section-header p {
-      color: var(--slate-600);
-      font-size: 1.02rem;
-    }
-
-    /* Tracks Section */
-    .tracks-section {
-      background: var(--purple-50);
-    }
-
-    .tracks-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 24px;
-    }
-
-    .track-card {
-      background: var(--white);
-      border: 1px solid var(--slate-200);
-      border-radius: var(--radius-lg);
-      padding: 32px;
-      box-shadow: var(--shadow-sm);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
-    }
-
-    .track-card:hover {
+    .swiss-card:hover {
       transform: translateY(-4px);
-      box-shadow: var(--shadow-md);
-      border-color: var(--purple-600);
     }
 
-    .track-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 18px;
+    /* Button Loading Spinner */
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+    .spinner {
+      width: 14px;
+      height: 14px;
+      border: 2px solid currentColor;
+      border-right-color: transparent;
+      border-radius: 9999px;
+      animation: spin 0.65s linear infinite;
+      display: inline-block;
     }
 
-    .track-icon {
-      width: 50px;
-      height: 50px;
-      border-radius: 12px;
-      background: var(--purple-100);
-      color: var(--purple-700);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
     }
-
-    .track-duration {
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--purple-700);
-      background: var(--purple-50);
-      border: 1px solid var(--purple-100);
-      padding: 4px 10px;
-      border-radius: 6px;
+    ::-webkit-scrollbar-track {
+      background: #09070F;
     }
-
-    .track-card h3 {
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--purple-950);
-      margin-bottom: 10px;
+    ::-webkit-scrollbar-thumb {
+      background: #3B1659;
+      border-radius: 3px;
     }
-
-    .track-card p {
-      color: var(--slate-600);
-      font-size: 0.95rem;
-      margin-bottom: 20px;
-    }
-
-    .skill-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 24px;
-    }
-
-    .skill-tags span {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--slate-700);
-      background: #F3F4F6;
-      padding: 5px 10px;
-      border-radius: 6px;
-    }
-
-    .track-card .btn {
-      width: 100%;
-    }
-
-    /* Program Format / How It Works */
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 22px;
-    }
-
-    .step-card {
-      background: var(--white);
-      border: 1px solid var(--slate-200);
-      border-radius: var(--radius-md);
-      padding: 26px 22px;
-      position: relative;
-    }
-
-    .step-num {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: var(--purple-700);
-      color: var(--gold-400);
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-weight: 800;
-      font-size: 0.95rem;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 16px;
-    }
-
-    .step-card h3 {
-      font-size: 1.08rem;
-      font-weight: 700;
-      color: var(--purple-950);
-      margin-bottom: 8px;
-    }
-
-    .step-card p {
-      font-size: 0.9rem;
-      color: var(--slate-600);
-    }
-
-    /* Tuition Section */
-    .tuition-section {
-      background: var(--purple-50);
-    }
-
-    .pricing-box {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--white);
-      border: 2px solid var(--purple-700);
-      border-radius: 22px;
-      overflow: hidden;
-      box-shadow: var(--shadow-md);
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-    }
-
-    .pricing-details {
-      padding: 38px;
-    }
-
-    .pricing-details h3 {
-      font-size: 1.5rem;
-      font-weight: 800;
-      color: var(--purple-950);
-      margin-bottom: 10px;
-    }
-
-    .pricing-details p {
-      color: var(--slate-600);
-      font-size: 0.95rem;
-      margin-bottom: 22px;
-    }
-
-    .pricing-perks {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .pricing-perks li {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.92rem;
-      color: var(--slate-700);
-      font-weight: 500;
-    }
-
-    .pricing-perks li svg {
-      color: var(--purple-700);
-      flex-shrink: 0;
-    }
-
-    .pricing-cta-panel {
-      background: var(--purple-900);
-      color: var(--white);
-      padding: 38px 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-    }
-
-    .price-label {
-      font-size: 0.8rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gold-400);
-      font-weight: 700;
-      margin-bottom: 6px;
-    }
-
-    .price-amount {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 2.85rem;
-      font-weight: 800;
-      color: var(--white);
-      line-height: 1.1;
-      margin-bottom: 6px;
-    }
-
-    .price-note {
-      font-size: 0.84rem;
-      color: rgba(255, 255, 255, 0.75);
-      margin-bottom: 24px;
-    }
-
-    .pricing-cta-panel .btn {
-      width: 100%;
-      padding: 14px 20px;
-      margin-bottom: 14px;
-    }
-
-    .paystack-trust {
-      font-size: 0.78rem;
-      color: rgba(255, 255, 255, 0.7);
-    }
-
-    /* FAQ Section */
-    .faq-list {
-      max-width: 780px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .faq-item {
-      border: 1px solid var(--slate-200);
-      border-radius: var(--radius-md);
-      background: var(--white);
-      overflow: hidden;
-    }
-
-    .faq-question {
-      width: 100%;
-      background: none;
-      border: none;
-      padding: 20px 24px;
-      text-align: left;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--purple-950);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      cursor: pointer;
-    }
-
-    .faq-question span.icon {
-      font-size: 1.3rem;
-      color: var(--purple-700);
-      transition: transform 0.2s ease;
-    }
-
-    .faq-item.active .faq-question span.icon {
-      transform: rotate(45deg);
-    }
-
-    .faq-answer {
-      display: none;
-      padding: 0 24px 20px;
-      color: var(--slate-600);
-      font-size: 0.94rem;
-      border-top: 1px solid #F3F4F6;
-      padding-top: 14px;
-    }
-
-    .faq-item.active .faq-answer {
-      display: block;
-    }
-
-    /* Footer */
-    footer {
-      background: var(--purple-950);
-      color: rgba(255, 255, 255, 0.8);
-      padding: 64px 0 32px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 0.8fr 1.1fr;
-      gap: 40px;
-      padding-bottom: 42px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-    }
-
-    .footer-brand .brand-name {
-      color: var(--white);
-    }
-
-    .footer-brand .brand-sub {
-      color: var(--gold-400);
-    }
-
-    .footer-desc {
-      margin-top: 16px;
-      font-size: 0.92rem;
-      color: rgba(255, 255, 255, 0.72);
-      max-width: 340px;
-    }
-
-    .social-row {
-      display: flex;
-      gap: 12px;
-      margin-top: 22px;
-    }
-
-    .social-link {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--white);
-      transition: all 0.2s ease;
-    }
-
-    .social-link:hover {
-      background: var(--gold-500);
-      color: var(--purple-950);
-      transform: translateY(-2px);
-    }
-
-    .footer-col h4 {
-      color: var(--white);
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .footer-links {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      font-size: 0.92rem;
-    }
-
-    .footer-links a:hover {
-      color: var(--gold-400);
-    }
-
-    .contact-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 12px;
-      font-size: 0.92rem;
-    }
-
-    .contact-item svg {
-      color: var(--gold-400);
-      flex-shrink: 0;
-    }
-
-    .contact-item a:hover {
-      color: var(--gold-400);
-      text-decoration: underline;
-    }
-
-    .footer-bottom {
-      padding-top: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.84rem;
-      color: rgba(255, 255, 255, 0.58);
-    }
-
-    /* Responsive Breakpoints */
-    @media (max-width: 960px) {
-      .hero-grid,
-      .pricing-box,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .steps-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .nav-links {
-        display: none;
-      }
-    }
-
-    @media (max-width: 640px) {
-      .tracks-grid,
-      .steps-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        padding: 54px 0 64px;
-      }
-
-      .hero-meta-strip {
-        grid-template-columns: 1fr;
-        gap: 12px;
-      }
-
-      .pricing-details,
-      .pricing-cta-panel {
-        padding: 28px 22px;
-      }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F8A92C;
     }
   </style>
 </head>
-<body>
+<body class="antialiased selection:bg-royal selection:text-white">
 
-  <!-- Top Announcement Bar -->
-  <div class="top-banner">
-    <span class="badge">Enrollment Open — Limited Slots</span>
-    Registration closes <strong>1 Dec. 2026</strong> &bull; Cohort starts <strong>10 Dec. 2026</strong>
-    <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer">Reserve Your Seat &rarr;</a>
+  <!-- =====================================================================
+       GLOBAL REUSABLE SVG SYMBOL LIBRARY (OFFICIAL ITERATE TECH ACADEMY LOGO)
+       ===================================================================== -->
+  <svg width="0" height="0" class="hidden" aria-hidden="true">
+    <defs>
+      <symbol id="ita-logo" viewBox="0 0 100 100">
+        <!-- Rounded Square Background in Royal Purple (#54247A) -->
+        <rect width="100" height="100" rx="18" fill="#54247A" />
+        <!-- Warm Amber-Gold (#F8A92C) Left-Pointing Geometric Chevron -->
+        <polygon points="49,4 3,50 22.5,69.5 45.5,69.5 26,50 49,27" fill="#F8A92C" />
+        <!-- Point-Symmetric Crisp White (#FFFFFF) Right-Pointing Geometric Chevron -->
+        <polygon points="51,96 97,50 77.5,30.5 54.5,30.5 74,50 51,73" fill="#FFFFFF" />
+        <!-- Small Center Amber-Gold (#F8A92C) Right-Angle Corner Bracket -->
+        <path d="M44.5 48.5 H50 V56.5 L47.6 54.1 V50.9 H46.9 Z" fill="#F8A92C" />
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- =====================================================================
+       1. ARCHITECTURAL PRELOADER & SPLIT CURTAIN REVEAL
+       ===================================================================== -->
+  <div id="preloader" class="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-[#F3F1FA] text-obsidian transition-opacity duration-500">
+    <!-- Top & Bottom Curtain Panels -->
+    <div id="preloader-top" class="absolute inset-x-0 top-0 h-1/2 bg-[#F3F1FA] transition-transform duration-700 ease-[cubic-bezier(0.76,0,0.24,1)]"></div>
+    <div id="preloader-bottom" class="absolute inset-x-0 bottom-0 h-1/2 bg-[#F3F1FA] transition-transform duration-700 ease-[cubic-bezier(0.76,0,0.24,1)]"></div>
+
+    <!-- Corner Viewport Crosshairs -->
+    <span class="fixed top-5 left-6 font-display text-xs text-royal/50 z-10">+</span>
+    <span class="fixed top-5 right-6 font-display text-xs text-royal/50 z-10">+</span>
+    <span class="fixed bottom-5 left-6 font-display text-xs text-royal/50 z-10">+</span>
+    <span class="fixed bottom-5 right-6 font-display text-xs text-royal/50 z-10">+</span>
+
+    <!-- Animated Official Iterate Tech Academy Emblem Lockup -->
+    <div id="preloader-emblem" class="relative z-10 flex flex-col items-center transition-all duration-500">
+      <div class="relative p-5 border-l border-t border-royal/40">
+        <svg class="w-20 h-20 shadow-2xl shadow-royal/30 rounded-[14px]" viewBox="0 0 100 100" role="img" aria-label="Iterate Tech Academy Emblem">
+          <rect class="preloader-square" width="100" height="100" rx="18" fill="#54247A" />
+          <polygon class="preloader-chev-left" points="49,4 3,50 22.5,69.5 45.5,69.5 26,50 49,27" fill="#F8A92C" />
+          <polygon class="preloader-chev-right" points="51,96 97,50 77.5,30.5 54.5,30.5 74,50 51,73" fill="#FFFFFF" />
+          <path class="preloader-corner-arrow" d="M44.5 48.5 H50 V56.5 L47.6 54.1 V50.9 H46.9 Z" fill="#F8A92C" />
+        </svg>
+      </div>
+      <div class="mt-4 flex items-center gap-3 font-display text-[11px] font-bold tracking-[0.22em] text-royal uppercase">
+        <span>LEARN</span>
+        <span class="text-gold">•</span>
+        <span>BUILD</span>
+        <span class="text-gold">•</span>
+        <span>GROW</span>
+      </div>
+    </div>
   </div>
 
-  <!-- Navigation Bar -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#" class="brand">
-        <div class="brand-logo-box" aria-hidden="true">
-          <!-- Exact Geometric Brand Mark matching Iterate Tech Logo -->
-          <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <polygon points="48,10 10,48 30,68 46,68 26,48 48,26" fill="#F5A623" />
-            <polygon points="54,32 74,52 52,74 52,90 90,52 70,32" fill="#FFFFFF" />
-            <polygon points="45,46 53,46 53,54" fill="#F5A623" />
-          </svg>
-        </div>
-        <div class="brand-text">
-          <span class="brand-name">Iterate Tech</span>
-          <span class="brand-sub">Academy</span>
+  <!-- =====================================================================
+       2. STICKY GLASSMORPHIC NAVBAR
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 glass-surface border-b hairline-dark">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between">
+      <!-- Official Brand Emblem + Name -->
+      <a href="#" class="flex items-center gap-3 group">
+        <svg class="w-[38px] h-[38px] shrink-0 rounded-[7px] shadow-md shadow-royal/40 group-hover:scale-105 transition-transform" viewBox="0 0 100 100" role="img" aria-label="Iterate Tech Academy Logo">
+          <use href="#ita-logo" />
+        </svg>
+        <div class="flex flex-col">
+          <span class="font-display font-bold text-sm sm:text-base tracking-tight text-white leading-none">
+            Iterate <span class="text-gold">Tech</span> Academy
+          </span>
+          <span class="text-[10px] tracking-[0.18em] text-slateSoft uppercase mt-0.5 hidden sm:inline">
+            Learn. Build. Grow.
+          </span>
         </div>
       </a>
 
-      <nav class="nav-links" aria-label="Primary Navigation">
-        <a href="#tracks">Tracks</a>
-        <a href="#format">How It Works</a>
-        <a href="#tuition">Tuition</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">Contact</a>
+      <!-- Center Navigation Links -->
+      <nav class="hidden md:flex items-center gap-8 text-xs font-medium tracking-[0.08em] uppercase text-slateSoft">
+        <a href="#programs" class="hover:text-white transition-colors">Programs</a>
+        <a href="#pipeline" class="hover:text-white transition-colors">Learning Pipeline</a>
+        <a href="#partners" class="hover:text-white transition-colors">Partners</a>
+        <a href="#benefits" class="hover:text-white transition-colors">Benefits</a>
       </nav>
 
-      <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-        Enroll Now &mdash; &#8358;10,200
-      </a>
+      <!-- Right Primary CTA + Mobile Menu Button -->
+      <div class="flex items-center gap-2.5">
+        <button
+          onclick="openRegistrationModal('Upskill 1.0 — Jan/Feb 2027', 'AI Automation')"
+          class="px-3.5 sm:px-4 py-2.5 rounded-[4px] bg-royal hover:bg-royalBright text-white border border-purple-400/25 font-display text-[11px] sm:text-xs font-semibold tracking-wider uppercase transition-all shadow-lg shadow-royal/30 cursor-pointer"
+        >
+          Apply for Jan/Feb 2027
+        </button>
+        <button
+          id="mobile-menu-btn"
+          aria-label="Toggle Menu"
+          class="md:hidden p-2.5 rounded-[4px] border hairline-dark text-zinc-200 hover:text-white cursor-pointer"
+        >
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="square" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-obsidian/95 border-b hairline-dark px-6 py-4 space-y-3">
+      <a href="#programs" class="block text-xs font-display uppercase tracking-widest text-slateSoft hover:text-white py-2">01 / Programs</a>
+      <a href="#pipeline" class="block text-xs font-display uppercase tracking-widest text-slateSoft hover:text-white py-2">02 / Learning Pipeline</a>
+      <a href="#partners" class="block text-xs font-display uppercase tracking-widest text-slateSoft hover:text-white py-2">03 / Partners</a>
+      <a href="#benefits" class="block text-xs font-display uppercase tracking-widest text-slateSoft hover:text-white py-2">04 / Student Benefits</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <div class="status-pill">
-          <span class="status-dot"></span>
-          Enrollment Open &mdash; Limited Slots
+  <!-- =====================================================================
+       3. MOTION-DRIVEN HERO SECTION + INTERACTIVE THREE.JS 3x3 CUBE CLUSTER
+       ===================================================================== -->
+  <section id="hero-section" class="relative min-h-[88vh] bg-obsidian border-b hairline-dark overflow-hidden flex items-center">
+    <!-- Subtle Architectural Grid Lines + Ambient Royal Purple Radial Glow -->
+    <div class="absolute inset-0 pointer-events-none opacity-25"
+         style="background-image: linear-gradient(to right, rgba(124,58,237,0.12) 1px, transparent 1px), linear-gradient(to bottom, rgba(124,58,237,0.12) 1px, transparent 1px); background-size: 72px 72px;">
+    </div>
+    <div class="absolute -top-32 right-0 w-[520px] h-[520px] rounded-full bg-royal/25 blur-[130px] pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-[1400px] mx-auto w-full px-4 sm:px-6 lg:px-10 py-14 lg:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-center">
+      <!-- Left Editorial Column -->
+      <div class="lg:col-span-7 space-y-7">
+        <!-- Eyebrow Badge -->
+        <div class="inline-flex items-center gap-2.5 px-3 py-1.5 rounded-[4px] bg-royal/25 border border-royal/60">
+          <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+          <span class="font-display text-[11px] font-semibold tracking-[0.16em] uppercase text-white">
+            JAN / FEB 2027 COHORT INTAKE OPEN
+          </span>
         </div>
 
-        <h1>Build Job-Ready Tech Skills in <span>9 Practical Weeks.</span></h1>
+        <!-- Oversized Fluid Tight-Tracking Headline -->
+        <h1 class="hero-fluid-title font-display font-bold tracking-tightest text-white">
+          From Zero Experience to <span class="text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-gold to-amber-300">Real Tech Proof of Work.</span>
+        </h1>
 
-        <p class="hero-desc">
-          Join <strong>UPSKILL 1.0</strong> by Iterate Tech Academy &mdash; an intensive, mentor-led virtual program designed to take you from foundational concepts to real-world portfolio projects in Data Analytics, Cybersecurity, Web3, or AI Automation.
+        <!-- Editorial Subcopy -->
+        <p class="max-w-xl text-base sm:text-lg text-slateSoft leading-relaxed font-normal">
+          Live, tutor-led cohorts across <strong class="text-white">AI Automation, Data Analysis, Cybersecurity, and Web 3</strong>—engineered to take ambitious beginners from day-one setup to working portfolio projects and career mentorship.
         </p>
 
-        <div class="hero-actions">
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Register Now (&#8358;10,200) &rarr;
-          </a>
-          <a href="#tracks" class="btn btn-outline-light">
-            Explore 4 Tracks
+        <!-- Dual CTAs -->
+        <div class="flex flex-wrap items-center gap-4 pt-1">
+          <button
+            onclick="openRegistrationModal('Upskill 1.0 — Jan/Feb 2027', 'AI Automation')"
+            class="inline-flex items-center gap-3 px-6 py-3.5 rounded-[4px] bg-gold hover:bg-amber-400 text-obsidian font-display text-xs font-bold tracking-[0.12em] uppercase transition-all shadow-lg shadow-gold/20 cursor-pointer"
+          >
+            <span>Reserve Your Seat</span>
+            <span>→</span>
+          </button>
+          <a
+            href="#programs"
+            class="inline-flex items-center gap-3 px-6 py-3.5 rounded-[4px] bg-transparent border border-white/25 hover:border-gold hover:bg-royal/20 text-white font-display text-xs font-bold tracking-[0.12em] uppercase transition-all"
+          >
+            <span>Explore Programs</span>
+            <span class="text-gold">↓</span>
           </a>
         </div>
 
-        <div class="hero-meta-strip">
-          <div class="meta-item">
-            <small>Cohort Start Date</small>
-            <strong>10 Dec. 2026</strong>
+        <!-- Proof Pills -->
+        <div class="pt-4 flex flex-wrap gap-2.5">
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] glass-surface border hairline-dark text-xs text-zinc-200">
+            <span class="text-gold font-display font-bold">✦</span>
+            <span>50+ Builders Trained in Tech Bridge 1.0</span>
           </div>
-          <div class="meta-item">
-            <small>Registration Deadline</small>
-            <strong>1 Dec. 2026</strong>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] glass-surface border hairline-dark text-xs text-zinc-200">
+            <span class="text-gold font-display font-bold">✦</span>
+            <span>100% Live Interactive Sessions</span>
           </div>
-          <div class="meta-item">
-            <small>Program Duration</small>
-            <strong>9 Weeks (100% Virtual)</strong>
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] glass-surface border hairline-dark text-xs text-zinc-200">
+            <span class="text-gold font-display font-bold">✦</span>
+            <span>6 Months Post-Training Mentorship</span>
           </div>
         </div>
       </div>
 
-      <!-- Cohort Quick Overview Card -->
-      <aside class="hero-card" aria-label="UPSKILL 1.0 Cohort Summary">
-        <div class="hero-card-header">
-          <span class="hero-card-title">UPSKILL 1.0 Cohort</span>
-          <span class="cohort-tag">&#8358;10,200 Fee</span>
+      <!-- Right Interactive 3D Modular Cube Canvas -->
+      <div class="lg:col-span-5 relative flex flex-col items-center justify-center">
+        <div id="cube-canvas-wrapper" class="relative w-full h-[330px] sm:h-[420px] lg:h-[480px] rounded-[6px] border hairline-dark bg-gradient-to-b from-royal/[0.12] to-charcoal/60 overflow-hidden crosshair crosshair-tl crosshair-tr">
+          <canvas id="hero-cube-canvas" class="w-full h-full block"></canvas>
+
+          <!-- Graceful Non-WebGL Fallback Visual -->
+          <div id="webgl-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-6 text-center">
+            <svg class="w-24 h-24 rounded-[18px] shadow-2xl shadow-royal/40 mb-4" viewBox="0 0 100 100">
+              <use href="#ita-logo" />
+            </svg>
+            <div class="font-display font-bold text-sm uppercase tracking-widest text-gold">Modular Execution Matrix</div>
+            <p class="text-xs text-slateSoft max-w-xs mt-1">AI Automation • Data Analysis • Cybersecurity • Web 3</p>
+          </div>
+
+          <!-- Floating Spec Callout Card -->
+          <div class="absolute bottom-4 right-4 max-w-[225px] p-3.5 rounded-[4px] glass-surface border hairline-dark pointer-events-none">
+            <div class="flex items-center gap-2 text-[10px] font-display tracking-[0.15em] uppercase text-gold">
+              <span class="w-1.5 h-1.5 bg-royal inline-block"></span>
+              <span>MODULAR CURRICULUM</span>
+            </div>
+            <p class="text-[11px] text-slateSoft leading-snug mt-1.5">
+              Drag or move cursor to inspect; scroll down to expand the 3×3×3 execution matrix.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. CONTINUOUS INFINITE PARTNERS & SPONSORS MARQUEE
+       ===================================================================== -->
+  <section id="partners" class="bg-charcoal border-b hairline-dark">
+    <!-- Section Header Bar -->
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-4 border-b hairline-dark flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="w-2 h-2 bg-gold inline-block"></span>
+        <span class="font-display text-[11px] font-bold tracking-[0.2em] uppercase text-zinc-200">
+          CONFIRMED ECOSYSTEM PARTNERS & SPONSORS
+        </span>
+      </div>
+      <button
+        onclick="openModal('partnerModal')"
+        class="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] bg-royal/25 hover:bg-royal text-white border border-royal/60 font-display text-[11px] font-semibold uppercase tracking-wider transition-all cursor-pointer"
+      >
+        <span class="text-gold">+</span>
+        <span>Become an Ecosystem Partner / Sponsor</span>
+      </button>
+    </div>
+
+    <!-- Continuous Infinite Scrolling Ticker -->
+    <div class="relative overflow-hidden py-6 bg-obsidian/70">
+      <!-- Hidden Reusable Official Partner Crest Definitions (High-Detail Vector Emblems) -->
+      <svg width="0" height="0" class="hidden" aria-hidden="true">
+        <defs>
+          <!-- OFFICIAL NUESA UNN EMBLEM -->
+          <symbol id="logo-nuesa-unn" viewBox="0 0 220 250">
+            <!-- Top Stylized Mortarboard / Wing & Dual Pillars -->
+            <polygon points="62,6 92,22 168,14 148,26 84,32" fill="#FFFFFF" stroke="#18181B" stroke-width="2" stroke-linejoin="round" />
+            <path d="M98,32 A12,12 0 0,1 122,32 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+            <rect x="76" y="34" width="68" height="9" rx="1" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+            <rect x="84" y="43" width="12" height="17" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+            <rect x="124" y="43" width="12" height="17" fill="#FFFFFF" stroke="#18181B" stroke-width="2" />
+
+            <!-- Outer 12-Tooth Orange Cogwheel (#F28C33) -->
+            <g fill="#F28C33" stroke="#18181B" stroke-width="1.5">
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(0 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(30 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(60 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(90 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(120 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(150 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(180 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(210 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(240 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(270 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(300 110 144)" />
+              <rect x="101" y="54" width="18" height="16" rx="2" transform="rotate(330 110 144)" />
+              <circle cx="110" cy="144" r="76" />
+            </g>
+
+            <!-- Curved Text Paths Along Orange Gear Ring -->
+            <path id="nuesa-top-arc" d="M 48,144 A 62,62 0 1,1 172,144" fill="none" />
+            <path id="nuesa-bottom-arc" d="M 44,146 A 66,66 0 0,0 176,146" fill="none" />
+            <text fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="8.2" letter-spacing="0.45">
+              <textPath href="#nuesa-top-arc" startOffset="50%" text-anchor="middle">
+                NIGERIAN UNIVERSITIES ENGINEERING STUDENTS'
+              </textPath>
+            </text>
+            <text fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="800" font-size="9.5" letter-spacing="1.1">
+              <textPath href="#nuesa-bottom-arc" startOffset="50%" text-anchor="middle">
+                ★ NUESA ★ ASSOCIATION
+              </textPath>
+            </text>
+
+            <!-- Inner Split Circle -->
+            <clipPath id="nuesa-inner-clip">
+              <circle cx="110" cy="144" r="54" />
+            </clipPath>
+            <g clip-path="url(#nuesa-inner-clip)">
+              <!-- Upper White Half -->
+              <rect x="54" y="88" width="112" height="63" fill="#FFFFFF" />
+              <!-- Lower Vibrant Green Band (#1E9E42) -->
+              <rect x="54" y="151" width="112" height="50" fill="#1E9E42" />
+
+              <!-- Globe of Africa + Orbital Arrow Ring -->
+              <circle cx="110" cy="122" r="22" fill="none" stroke="#3F3F46" stroke-width="2.2" />
+              <path d="M102,107 C107,105 116,106 119,110 C122,114 125,118 122,123 C119,128 117,135 113,139 C110,141 107,138 106,133 C105,128 99,125 97,120 C95,115 98,109 102,107 Z" fill="#3F3F46" />
+              <!-- Orbital Ellipse & Rightward Arrow -->
+              <path d="M84,128 C78,123 89,114 110,111 C131,108 143,112 138,118 C133,124 114,130 93,131" fill="none" stroke="#3F3F46" stroke-width="2.5" stroke-linecap="round" />
+              <polyline points="118,119 126,122 120,129" fill="none" stroke="#3F3F46" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+
+              <!-- Motto Text on Green Half -->
+              <text x="110" y="162" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="6.4" letter-spacing="0.2">
+                TOWARDS INDIGENOUS
+              </text>
+              <text x="110" y="170.5" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="6.4" letter-spacing="0.2">
+                TECHNOLOGICAL
+              </text>
+              <text x="110" y="179" text-anchor="middle" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="6.4" letter-spacing="0.2">
+                ADVANCEMENT
+              </text>
+            </g>
+            <circle cx="110" cy="144" r="54" fill="none" stroke="#18181B" stroke-width="1.8" />
+          </symbol>
+
+          <!-- OFFICIAL NIMechE SC UNN EMBLEM -->
+          <symbol id="logo-nimeche-unn" viewBox="0 0 220 220">
+            <!-- Outer 18-Tooth Orange Cogwheel (#F47B20) -->
+            <g fill="#F47B20">
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(0 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(20 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(40 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(60 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(80 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(100 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(120 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(140 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(160 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(180 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(200 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(220 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(240 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(260 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(280 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(300 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(320 110 110)" />
+              <rect x="103" y="4" width="14" height="18" rx="1.5" transform="rotate(340 110 110)" />
+              <circle cx="110" cy="110" r="91" />
+            </g>
+
+            <!-- Dark Green Ring (#0A6B37) Bordered in White -->
+            <circle cx="110" cy="110" r="86" fill="#0A6B37" stroke="#FFFFFF" stroke-width="1.5" />
+            <circle cx="110" cy="110" r="63" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1.5" />
+
+            <!-- Radial White Dividers Between Top & Bottom Ring Text -->
+            <line x1="41" y1="164" x2="59" y2="150" stroke="#FFFFFF" stroke-width="2" />
+            <line x1="179" y1="164" x2="161" y2="150" stroke="#FFFFFF" stroke-width="2" />
+
+            <!-- Curved Ring Typography -->
+            <path id="nimeche-top-arc" d="M 38,134 A 74,74 0 1,1 182,134" fill="none" />
+            <path id="nimeche-bottom-arc" d="M 46,154 A 76,76 0 0,0 174,154" fill="none" />
+            <text fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="9.2" letter-spacing="0.3">
+              <textPath href="#nimeche-top-arc" startOffset="50%" text-anchor="middle">
+                The Nigerian Institution of Mechanical Engineers
+              </textPath>
+            </text>
+            <text fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="700" font-size="8.2" letter-spacing="0.3">
+              <textPath href="#nimeche-bottom-arc" startOffset="50%" text-anchor="middle">
+                The Nigerian Society of Engineers
+              </textPath>
+            </text>
+
+            <!-- Inner Centerpiece -->
+            <clipPath id="nimeche-inner-clip">
+              <circle cx="110" cy="110" r="62" />
+            </clipPath>
+            <g clip-path="url(#nimeche-inner-clip)">
+              <!-- Warm Cream Center Background -->
+              <rect x="46" y="46" width="128" height="128" fill="#FFFDF7" />
+
+              <!-- Top Stylized Wing/Aircraft Profile & Beam -->
+              <polygon points="84,56 102,65 136,64 115,52 117,58 96,60" fill="#FFFFFF" stroke="#18181B" stroke-width="1.6" stroke-linejoin="round" />
+              <path d="M104,67 A7,7 0 0,1 116,67 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5" />
+              <rect x="90" y="68" width="40" height="4.5" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5" />
+              <rect x="97" y="72.5" width="5" height="9" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5" />
+              <rect x="118" y="72.5" width="5" height="9" fill="#FFFFFF" stroke="#18181B" stroke-width="1.5" />
+
+              <!-- Golden-Yellow Half-Cogwheel (#F7C61D) -->
+              <g fill="#F7C61D" stroke="#18181B" stroke-width="1.1">
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(-70 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(-50 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(-30 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(-10 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(10 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(30 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(50 110 120)" />
+                <rect x="106.5" y="79" width="7" height="9" transform="rotate(70 110 120)" />
+                <path d="M74,120 A36,36 0 0,1 146,120 Z" />
+              </g>
+              <path d="M81,120 A29,29 0 0,1 139,120 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="1.1" />
+
+              <!-- Red Suspension Bridge (#D92929) With Two Lattice Towers -->
+              <g stroke="#D92929" fill="none">
+                <polygon points="86,120 90,101 94,101 98,120" stroke-width="1.6" />
+                <line x1="88" y1="110" x2="96" y2="110" stroke-width="1.2" />
+                <line x1="88" y1="106" x2="96" y2="116" stroke-width="1" />
+                <line x1="96" y1="106" x2="88" y2="116" stroke-width="1" />
+
+                <polygon points="122,120 126,101 130,101 134,120" stroke-width="1.6" />
+                <line x1="124" y1="110" x2="132" y2="110" stroke-width="1.2" />
+                <line x1="124" y1="106" x2="132" y2="116" stroke-width="1" />
+                <line x1="132" y1="106" x2="124" y2="116" stroke-width="1" />
+
+                <line x1="83" y1="103" x2="137" y2="103" stroke-width="2" />
+                <path d="M92,103 Q110,114 128,103" stroke-width="1.4" />
+                <line x1="101" y1="103" x2="101" y2="107.5" stroke-width="1" />
+                <line x1="110" y1="103" x2="110" y2="108.5" stroke-width="1" />
+                <line x1="119" y1="103" x2="119" y2="107.5" stroke-width="1" />
+              </g>
+
+              <!-- Lower Dark Green Semicircle With NSE Crest Details -->
+              <path d="M62,121 L158,121 A48,48 0 0,1 62,121 Z" fill="#0A6B37" stroke="#18181B" stroke-width="1.2" />
+              <text x="110" y="132" text-anchor="middle" fill="#18181B" font-family="Arial, sans-serif" font-weight="800" font-size="7.5" letter-spacing="0.4">
+                NIGERIAN
+              </text>
+              <path d="M91,139 C96,136 104,139 110,143 C116,139 124,136 129,139 L126,149 C121,146 115,146 110,144 C105,146 99,146 94,149 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="1.4" stroke-linejoin="round" />
+              <text x="83" y="146" text-anchor="middle" fill="#18181B" font-family="Arial, sans-serif" font-weight="700" font-size="5.5">ESTD</text>
+              <text x="137" y="146" text-anchor="middle" fill="#18181B" font-family="Arial, sans-serif" font-weight="700" font-size="5.5">1958</text>
+              <text x="110" y="155" text-anchor="middle" fill="#18181B" font-family="Arial, sans-serif" font-weight="700" font-size="5.5">AD</text>
+              <text x="110" y="163" text-anchor="middle" fill="#18181B" font-family="Arial, sans-serif" font-weight="800" font-size="6.4" letter-spacing="0.2">
+                SOCIETY OF ENGINEERS
+              </text>
+            </g>
+          </symbol>
+        </defs>
+      </svg>
+
+      <div class="animate-marquee-left items-center gap-8">
+        <!-- MARQUEE SET A -->
+        <!-- Partner 1: NIMechE SC UNN -->
+        <div class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] glass-surface border hairline-dark hover:border-royal/60 transition-colors shrink-0">
+          <div class="w-12 h-12 rounded-full bg-white p-1 flex items-center justify-center shrink-0 shadow-md">
+            <svg class="w-full h-full" viewBox="0 0 220 220" role="img" aria-label="NIMechE SC UNN Official Logo">
+              <use href="#logo-nimeche-unn" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-sm text-white tracking-tight">NIMechE SC UNN</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-gold/15 text-gold font-display uppercase">Official Partner</span>
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">The Nigerian Institution of Mechanical Engineers — Student Chapter, UNN</p>
+          </div>
         </div>
 
-        <ul class="hero-card-list">
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Choose 1 specialized track: Data Analytics, Cybersecurity, Web3, or AI Automation</span>
-          </li>
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Live interactive classes with experienced industry tutors</span>
-          </li>
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Private Discord community for daily support, mentorship &amp; code reviews</span>
-          </li>
-          <li>
-            <span class="check-icon">&#10003;</span>
-            <span>Hands-on capstone project &amp; verified Certificate of Completion</span>
-          </li>
-        </ul>
-
-        <div class="deadline-box">
-          <span>Application Closes:</span>
-          <strong>1 Dec. 2026</strong>
+        <!-- Partner 2: NUESA UNN -->
+        <div class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] glass-surface border hairline-dark hover:border-royal/60 transition-colors shrink-0">
+          <div class="w-12 h-12 rounded-full bg-zinc-950 border border-white/15 p-0.5 flex items-center justify-center shrink-0 shadow-md">
+            <svg class="w-full h-full" viewBox="0 0 220 250" role="img" aria-label="NUESA UNN Official Logo">
+              <use href="#logo-nuesa-unn" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-sm text-white tracking-tight">NUESA UNN</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-royal/30 text-purple-200 font-display uppercase">Faculty Partner</span>
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">Nigerian Universities Engineering Students' Association — UNN</p>
+          </div>
         </div>
 
-        <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-gold" style="width: 100%;">
-          Proceed to Registration &rarr;
+        <!-- Interactive Slot 3: + Become an Ecosystem Partner / Sponsor -->
+        <button
+          onclick="openModal('partnerModal')"
+          class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] bg-royal/15 border border-dashed border-royal/70 hover:bg-royal/25 transition-all shrink-0 text-left cursor-pointer group"
+        >
+          <div class="w-12 h-12 rounded-full border border-royal/70 flex items-center justify-center font-display text-lg font-bold text-gold group-hover:scale-110 transition-transform">
+            +
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm text-white group-hover:text-gold transition-colors">
+              Become an Ecosystem Partner / Sponsor
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">Student chapters, tech clubs, hubs & sponsors — collaborate with us</p>
+          </div>
+        </button>
+
+        <!-- MARQUEE SET B (Exact Duplicate for Seamless Infinite Loop) -->
+        <!-- Partner 1: NIMechE SC UNN -->
+        <div class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] glass-surface border hairline-dark hover:border-royal/60 transition-colors shrink-0">
+          <div class="w-12 h-12 rounded-full bg-white p-1 flex items-center justify-center shrink-0 shadow-md">
+            <svg class="w-full h-full" viewBox="0 0 220 220" role="img" aria-label="NIMechE SC UNN Official Logo">
+              <use href="#logo-nimeche-unn" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-sm text-white tracking-tight">NIMechE SC UNN</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-gold/15 text-gold font-display uppercase">Official Partner</span>
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">The Nigerian Institution of Mechanical Engineers — Student Chapter, UNN</p>
+          </div>
+        </div>
+
+        <!-- Partner 2: NUESA UNN -->
+        <div class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] glass-surface border hairline-dark hover:border-royal/60 transition-colors shrink-0">
+          <div class="w-12 h-12 rounded-full bg-zinc-950 border border-white/15 p-0.5 flex items-center justify-center shrink-0 shadow-md">
+            <svg class="w-full h-full" viewBox="0 0 220 250" role="img" aria-label="NUESA UNN Official Logo">
+              <use href="#logo-nuesa-unn" />
+            </svg>
+          </div>
+          <div>
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-sm text-white tracking-tight">NUESA UNN</span>
+              <span class="text-[10px] px-1.5 py-0.5 rounded-[2px] bg-royal/30 text-purple-200 font-display uppercase">Faculty Partner</span>
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">Nigerian Universities Engineering Students' Association — UNN</p>
+          </div>
+        </div>
+
+        <!-- Interactive Slot 3: + Become an Ecosystem Partner / Sponsor -->
+        <button
+          onclick="openModal('partnerModal')"
+          class="flex items-center gap-4 px-6 py-3.5 rounded-[4px] bg-royal/15 border border-dashed border-royal/70 hover:bg-royal/25 transition-all shrink-0 text-left cursor-pointer group mr-8"
+        >
+          <div class="w-12 h-12 rounded-full border border-royal/70 flex items-center justify-center font-display text-lg font-bold text-gold group-hover:scale-110 transition-transform">
+            +
+          </div>
+          <div>
+            <div class="font-display font-bold text-sm text-white group-hover:text-gold transition-colors">
+              Become an Ecosystem Partner / Sponsor
+            </div>
+            <p class="text-xs text-slateSoft mt-0.5">Student chapters, tech clubs, hubs & sponsors — collaborate with us</p>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. FULL-WIDTH KINETIC TYPOGRAPHY BANNER
+       ===================================================================== -->
+  <div class="bg-obsidian border-b hairline-dark py-6 overflow-hidden select-none">
+    <div class="animate-marquee-kinetic items-center">
+      <div class="flex items-center gap-8 font-display font-bold text-3xl sm:text-5xl tracking-tightest text-white uppercase pr-8">
+        <span class="text-gold">+</span>
+        <span>LEARN</span>
+        <span class="text-royal">+</span>
+        <span>BUILD</span>
+        <span class="text-gold">+</span>
+        <span>GROW</span>
+        <span class="text-royal">+</span>
+        <span class="text-zinc-300">UPSKILL 1.0</span>
+        <span class="text-gold">+</span>
+        <span class="text-zinc-300">TECH BRIDGE 2.0</span>
+      </div>
+      <div class="flex items-center gap-8 font-display font-bold text-3xl sm:text-5xl tracking-tightest text-white uppercase pr-8" aria-hidden="true">
+        <span class="text-gold">+</span>
+        <span>LEARN</span>
+        <span class="text-royal">+</span>
+        <span>BUILD</span>
+        <span class="text-gold">+</span>
+        <span>GROW</span>
+        <span class="text-royal">+</span>
+        <span class="text-zinc-300">UPSKILL 1.0</span>
+        <span class="text-gold">+</span>
+        <span class="text-zinc-300">TECH BRIDGE 2.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       6. INTERACTIVE 4-STAGE ISOMETRIC LEARNING PIPELINE & IMPACT METRICS
+       ===================================================================== -->
+  <section id="pipeline" class="bg-stone text-obsidian border-b hairline-light py-20 lg:py-28">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+      <!-- Top Editorial Two-Column Header -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-12 border-b hairline-light reveal-up">
+        <div class="lg:col-span-7">
+          <div class="font-display text-[11px] font-bold tracking-[0.2em] uppercase text-royal mb-3">
+            LEARNING PIPELINE // HOW WE TRAIN
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tightest leading-[1.06] text-obsidian">
+            Structured execution from day one—not passive video dumps.
+          </h2>
+        </div>
+        <div class="lg:col-span-5 flex items-end">
+          <p class="text-sm sm:text-base text-zinc-700 leading-relaxed">
+            Every cohort at Iterate Tech Academy runs on an engineered four-stage pipeline. We take learners with zero prior background through live instructor sessions, real portfolio & hackathon builds, and six months of post-training career guidance.
+          </p>
+        </div>
+      </div>
+
+      <!-- Interactive Animated SVG Isometric Pipeline Diagram -->
+      <div class="my-12 p-4 sm:p-8 rounded-[6px] bg-stoneLight border hairline-light reveal-up">
+        <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+          <span class="font-display text-xs font-bold uppercase tracking-[0.16em] text-zinc-600">
+            INTERACTIVE 4-STAGE PIPELINE — CLICK OR HOVER ANY NODE
+          </span>
+          <div id="iso-stage-badge" class="px-3 py-1 rounded-[4px] bg-obsidian text-white font-display text-xs font-medium">
+            Active Stage: 01 Zero-Experience Intake & Onboarding
+          </div>
+        </div>
+
+        <!-- Isometric SVG Canvas -->
+        <div class="w-full overflow-x-auto">
+          <svg viewBox="0 0 960 315" class="w-full min-w-[680px] h-auto select-none" fill="none">
+            <!-- Subtle Isometric Grid Lines -->
+            <g stroke="#09070F" stroke-opacity="0.06" stroke-width="1">
+              <line x1="60" y1="260" x2="900" y2="260" />
+              <line x1="60" y1="160" x2="900" y2="160" />
+              <line x1="60" y1="60" x2="900" y2="60" />
+            </g>
+
+            <!-- Live Animated Signal Connector Lines -->
+            <path d="M180 160 L370 160" stroke="#54247A" stroke-width="2.5" class="iso-signal-line" />
+            <path d="M430 160 L610 160" stroke="#54247A" stroke-width="2.5" class="iso-signal-line" />
+            <path d="M670 160 L840 160" stroke="#F8A92C" stroke-width="2.5" class="iso-signal-line" />
+
+            <!-- STAGE 01 NODE: Zero-Experience Intake & Onboarding -->
+            <g class="cursor-pointer group" onclick="selectIsoStage(1)" onmouseenter="selectIsoStage(1)">
+              <polygon points="120,115 190,150 120,185 50,150" fill="#FFFFFF" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="50,150 120,185 120,202 50,167" fill="#DDD6FE" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="190,150 120,185 120,202 190,167" fill="#EDE9FE" stroke="#09070F" stroke-width="1.5" />
+              <circle cx="120" cy="150" r="10" fill="#54247A" class="iso-ping" />
+              <circle cx="120" cy="150" r="6" fill="#54247A" />
+              <text x="120" y="232" text-anchor="middle" fill="#54247A" font-family="Space Grotesk" font-weight="700" font-size="11" letter-spacing="1.5">STAGE 01</text>
+              <text x="120" y="252" text-anchor="middle" fill="#09070F" font-family="Space Grotesk" font-weight="700" font-size="13.5">Zero-Experience Intake</text>
+              <text x="120" y="270" text-anchor="middle" fill="#52525B" font-family="Inter" font-size="11">&amp; Onboarding Starter Kit</text>
+            </g>
+
+            <!-- STAGE 02 NODE: 10 Weeks Live Interactive Classes -->
+            <g class="cursor-pointer group" onclick="selectIsoStage(2)" onmouseenter="selectIsoStage(2)">
+              <polygon points="360,115 430,150 360,185 290,150" fill="#FFFFFF" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="290,150 360,185 360,202 290,167" fill="#DDD6FE" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="430,150 360,185 360,202 430,167" fill="#EDE9FE" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="360,96 410,121 360,146 310,121" fill="#54247A" fill-opacity="0.16" stroke="#54247A" stroke-width="1.4" />
+              <circle cx="360" cy="150" r="6" fill="#09070F" />
+              <text x="360" y="232" text-anchor="middle" fill="#54247A" font-family="Space Grotesk" font-weight="700" font-size="11" letter-spacing="1.5">STAGE 02</text>
+              <text x="360" y="252" text-anchor="middle" fill="#09070F" font-family="Space Grotesk" font-weight="700" font-size="13.5">10 Weeks Live Classes</text>
+              <text x="360" y="270" text-anchor="middle" fill="#52525B" font-family="Inter" font-size="11">Interactive Tutors + Recordings</text>
+            </g>
+
+            <!-- STAGE 03 NODE: Real Portfolio & Hackathon Builds -->
+            <g class="cursor-pointer group" onclick="selectIsoStage(3)" onmouseenter="selectIsoStage(3)">
+              <polygon points="600,115 670,150 600,185 530,150" fill="#FFFFFF" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="530,150 600,185 600,202 530,167" fill="#DDD6FE" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="670,150 600,185 600,202 670,167" fill="#EDE9FE" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="600,90 650,115 600,140 550,115" fill="#F8A92C" fill-opacity="0.22" stroke="#F8A92C" stroke-width="1.4" />
+              <circle cx="600" cy="150" r="6" fill="#F8A92C" />
+              <text x="600" y="232" text-anchor="middle" fill="#54247A" font-family="Space Grotesk" font-weight="700" font-size="11" letter-spacing="1.5">STAGE 03</text>
+              <text x="600" y="252" text-anchor="middle" fill="#09070F" font-family="Space Grotesk" font-weight="700" font-size="13.5">Portfolio &amp; Hackathons</text>
+              <text x="600" y="270" text-anchor="middle" fill="#52525B" font-family="Inter" font-size="11">Real Builds &amp; Demo Day</text>
+            </g>
+
+            <!-- STAGE 04 NODE: 6 Months Career & Builder Mentorship -->
+            <g class="cursor-pointer group" onclick="selectIsoStage(4)" onmouseenter="selectIsoStage(4)">
+              <polygon points="840,115 910,150 840,185 770,150" fill="#54247A" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="770,150 840,185 840,202 770,167" fill="#3B1659" stroke="#09070F" stroke-width="1.5" />
+              <polygon points="910,150 840,185 840,202 910,167" fill="#461D66" stroke="#09070F" stroke-width="1.5" />
+              <circle cx="840" cy="150" r="10" fill="#F8A92C" class="iso-ping" />
+              <circle cx="840" cy="150" r="6" fill="#F8A92C" />
+              <text x="840" y="232" text-anchor="middle" fill="#54247A" font-family="Space Grotesk" font-weight="700" font-size="11" letter-spacing="1.5">STAGE 04</text>
+              <text x="840" y="252" text-anchor="middle" fill="#09070F" font-family="Space Grotesk" font-weight="700" font-size="13.5">6 Months Mentorship</text>
+              <text x="840" y="270" text-anchor="middle" fill="#52525B" font-family="Inter" font-size="11">Career &amp; Builder Network</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Interactive Stage Readout Banner -->
+        <div id="iso-stage-description" class="mt-4 p-4 rounded-[4px] bg-white border hairline-light flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <p class="text-xs sm:text-sm text-zinc-700">
+            <strong class="text-obsidian">01 Zero-Experience Intake & Onboarding:</strong> Every learner receives a curated beginner starter kit, environment setup guide, and Discord onboarding before classes begin.
+          </p>
+          <span class="font-display text-[11px] font-bold uppercase tracking-wider text-royal shrink-0">Stage 01 / 04</span>
+        </div>
+      </div>
+
+      <!-- Impact Metrics Grid -->
+      <div class="mt-14 reveal-up">
+        <div class="font-display text-[11px] font-bold tracking-[0.2em] uppercase text-zinc-500 mb-2">
+          PROVEN IMPACT METRICS
+        </div>
+        <h3 class="font-display font-bold text-2xl sm:text-4xl tracking-tight text-obsidian mb-8">
+          What our training model is built on.
+        </h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Stat Card 1: 50+ Builders Trained in Tech Bridge 1.0 -->
+          <div class="swiss-card p-7 rounded-[6px] bg-obsidian text-white flex flex-col justify-between min-h-[245px]">
+            <div class="font-display text-[11px] font-bold tracking-[0.18em] uppercase text-slateSoft">
+              TECH BRIDGE 1.0 ALUMNI
+            </div>
+            <div class="my-5 font-display font-bold text-5xl sm:text-6xl tracking-tightest text-white">
+              <span class="count-up" data-target="50">0</span><span class="text-gold">+</span>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed">
+              Builders trained from zero experience in <strong class="text-white">Tech Bridge 1.0</strong>—completing intensive practical training and a live hackathon.
+            </p>
+          </div>
+
+          <!-- Stat Card 2: 10 Wks Live Interactive Instruction -->
+          <div class="swiss-card p-7 rounded-[6px] bg-white border hairline-light text-obsidian flex flex-col justify-between min-h-[245px]">
+            <div class="font-display text-[11px] font-bold tracking-[0.18em] uppercase text-zinc-500">
+              LIVE INTERACTIVE INSTRUCTION
+            </div>
+            <div class="my-5 font-display font-bold text-5xl sm:text-6xl tracking-tightest text-obsidian">
+              <span class="count-up" data-target="10">0</span> <span class="text-2xl font-semibold text-zinc-600">Wks</span>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+              Real-time tutor-led sessions with full class recordings, weekly practical assignments, and hands-on capstone deliverables.
+            </p>
+          </div>
+
+          <!-- Stat Card 3: 6 Mos Post-Training Mentorship -->
+          <div class="swiss-card p-7 rounded-[6px] bg-white border hairline-light text-obsidian flex flex-col justify-between min-h-[245px]">
+            <div class="font-display text-[11px] font-bold tracking-[0.18em] uppercase text-zinc-500">
+              POST-TRAINING MENTORSHIP
+            </div>
+            <div class="my-5 font-display font-bold text-5xl sm:text-6xl tracking-tightest text-royal">
+              <span class="count-up" data-target="6">0</span> <span class="text-2xl font-semibold text-obsidian">Mos</span>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-600 leading-relaxed">
+              Continued post-training mentorship, LinkedIn profile optimization, hackathon team matching, and curated tech opportunity alerts.
+            </p>
+          </div>
+
+          <!-- Stat Card 4: 4 In-Demand Tech Tracks -->
+          <div class="swiss-card p-7 rounded-[6px] bg-royal text-white flex flex-col justify-between min-h-[245px]">
+            <div class="font-display text-[11px] font-bold tracking-[0.18em] uppercase text-purple-200">
+              IN-DEMAND TECH TRACKS
+            </div>
+            <div class="my-5 font-display font-bold text-5xl sm:text-6xl tracking-tightest text-gold">
+              <span class="count-up" data-target="4">0</span> <span class="text-2xl font-semibold text-white">Tracks</span>
+            </div>
+            <p class="text-xs sm:text-sm text-purple-100 leading-relaxed">
+              Focused pathways in <strong class="text-white">AI Automation, Data Analysis, Cybersecurity, and Web 3</strong> built for real portfolio output.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. TWO DISTINCT PROGRAM SHOWCASES (ZERO UPFRONT PRICING ON PAGE)
+       ===================================================================== -->
+  <section id="programs" class="bg-stoneLight text-obsidian border-b hairline-light py-20 lg:py-28">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+      <!-- Section Header -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 border-b hairline-light reveal-up">
+        <div>
+          <div class="font-display text-[11px] font-bold tracking-[0.2em] uppercase text-royal mb-3">
+            UPCOMING COHORTS // 2027 ROADMAP
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tightest text-obsidian">
+            Two distinct pathways to build real tech proof.
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-zinc-600">
+          Choose our 100% virtual specialized cohort or join the priority list for our next campus-and-hybrid flagship bootcamp.
+        </p>
+      </div>
+
+      <!-- Side-by-Side Interactive Program Cards -->
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+        <!-- ===============================================================
+             PROGRAM 01: UPSKILL 1.0 (JAN / FEB 2027 VIRTUAL COHORT)
+             =============================================================== -->
+        <div class="lg:col-span-7 swiss-card rounded-[6px] bg-obsidian text-white p-6 sm:p-10 flex flex-col justify-between border border-obsidian shadow-2xl reveal-up">
+          <div>
+            <!-- Program Top Tag Row -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b hairline-dark">
+              <div class="flex items-center gap-2.5">
+                <span class="px-2.5 py-1 rounded-[3px] bg-royal text-white font-display text-[11px] font-bold uppercase tracking-wider">
+                  PROGRAM 01
+                </span>
+                <span class="px-2.5 py-1 rounded-[3px] bg-gold/15 text-gold font-display text-[11px] font-semibold uppercase tracking-wider">
+                  JAN / FEB 2027 VIRTUAL COHORT
+                </span>
+              </div>
+              <span class="font-display text-xs text-slateSoft uppercase tracking-wider">
+                100% Virtual • 10 Weeks Live
+              </span>
+            </div>
+
+            <!-- Title & Overview -->
+            <h3 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-white mt-6">
+              Upskill 1.0
+            </h3>
+            <p class="text-sm sm:text-base text-slateSoft leading-relaxed mt-3">
+              An intensive 10-week virtual cohort built for beginners and career switchers ready to master an in-demand tech skill through live interactive instruction, real projects, and 6 months of follow-on mentorship.
+            </p>
+
+            <!-- Interactive Track Switcher Tabs -->
+            <div class="mt-8">
+              <div class="font-display text-[11px] font-bold tracking-[0.18em] uppercase text-slateSoft mb-3">
+                SELECT A TRACK TO INSPECT SYLLABUS & CAPSTONE BUILD
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-2" role="tablist">
+                <button
+                  onclick="selectTrack('ai')"
+                  id="tab-ai"
+                  class="track-tab px-3 py-2.5 rounded-[4px] bg-royal text-white border border-royal font-display text-xs font-bold text-left transition-all cursor-pointer"
+                >
+                  <span class="block text-[10px] opacity-75">01</span>
+                  AI Automation
+                </button>
+                <button
+                  onclick="selectTrack('data')"
+                  id="tab-data"
+                  class="track-tab px-3 py-2.5 rounded-[4px] bg-white/[0.04] text-zinc-300 border hairline-dark hover:border-white/30 font-display text-xs font-bold text-left transition-all cursor-pointer"
+                >
+                  <span class="block text-[10px] opacity-60">02</span>
+                  Data Analysis
+                </button>
+                <button
+                  onclick="selectTrack('cyber')"
+                  id="tab-cyber"
+                  class="track-tab px-3 py-2.5 rounded-[4px] bg-white/[0.04] text-zinc-300 border hairline-dark hover:border-white/30 font-display text-xs font-bold text-left transition-all cursor-pointer"
+                >
+                  <span class="block text-[10px] opacity-60">03</span>
+                  Cybersecurity
+                </button>
+                <button
+                  onclick="selectTrack('web3')"
+                  id="tab-web3"
+                  class="track-tab px-3 py-2.5 rounded-[4px] bg-white/[0.04] text-zinc-300 border hairline-dark hover:border-white/30 font-display text-xs font-bold text-left transition-all cursor-pointer"
+                >
+                  <span class="block text-[10px] opacity-60">04</span>
+                  Web 3
+                </button>
+              </div>
+
+              <!-- Dynamic Track Syllabus Readout Box -->
+              <div id="track-detail-box" class="mt-4 p-5 rounded-[4px] glass-surface border hairline-dark">
+                <div class="flex flex-wrap items-center justify-between gap-2">
+                  <h4 id="track-title" class="font-display font-bold text-base text-gold">
+                    01 / AI Automation & Intelligent Workflows
+                  </h4>
+                  <span id="track-tag" class="text-[10px] font-display uppercase tracking-wider px-2 py-0.5 rounded-[2px] bg-royal/40 text-purple-200">
+                    Agents • Prompts • Integrations
+                  </span>
+                </div>
+                <p id="track-desc" class="text-xs sm:text-sm text-zinc-200 mt-2.5 leading-relaxed">
+                  Master workflow automation, autonomous AI agents, prompt engineering, and no-code/low-code API integrations that eliminate repetitive business tasks.
+                </p>
+                <div id="track-deliverable" class="mt-3.5 pt-3 border-t hairline-dark text-xs text-slateSoft">
+                  <strong class="text-white">Capstone Build:</strong> End-to-end automated workflow & AI assistant pipeline deployed live.
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Registration CTA (Zero Price Shown on Page; Pre-selects Upskill 1.0 + Active Track) -->
+          <div class="mt-8 pt-6 border-t hairline-dark flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="text-xs text-slateSoft">
+              Scholarship-backed seats • Full onboarding details inside application
+            </div>
+            <button
+              id="upskill-apply-btn"
+              onclick="openRegistrationModal('Upskill 1.0 — Jan/Feb 2027', currentSelectedTrackName)"
+              class="w-full sm:w-auto px-6 py-3.5 rounded-[4px] bg-royal hover:bg-royalBright border border-purple-400/25 text-white font-display text-xs font-bold tracking-[0.12em] uppercase transition-all shadow-lg shadow-royal/40 cursor-pointer"
+            >
+              Apply for Upskill 1.0 →
+            </button>
+          </div>
+        </div>
+
+        <!-- ===============================================================
+             PROGRAM 02: TECH BRIDGE 2.0 (UPCOMING CAMPUS & HYBRID EDITION)
+             =============================================================== -->
+        <div class="lg:col-span-5 swiss-card rounded-[6px] bg-white border hairline-light p-6 sm:p-10 flex flex-col justify-between reveal-up">
+          <div>
+            <!-- Program Top Tag Row -->
+            <div class="flex flex-wrap items-center justify-between gap-3 pb-6 border-b hairline-light">
+              <div class="flex items-center gap-2.5">
+                <span class="px-2.5 py-1 rounded-[3px] bg-obsidian text-white font-display text-[11px] font-bold uppercase tracking-wider">
+                  PROGRAM 02
+                </span>
+                <span class="px-2.5 py-1 rounded-[3px] bg-amber-100 text-amber-900 font-display text-[11px] font-semibold uppercase tracking-wider">
+                  CAMPUS & HYBRID EDITION
+                </span>
+              </div>
+              <span class="font-display text-xs text-zinc-500 uppercase tracking-wider">
+                Physical + Virtual Labs
+              </span>
+            </div>
+
+            <!-- Title & Overview -->
+            <h3 class="font-display font-bold text-3xl sm:text-4xl tracking-tight text-obsidian mt-6">
+              Tech Bridge 2.0
+            </h3>
+            <p class="text-sm sm:text-base text-zinc-600 leading-relaxed mt-3">
+              The second edition of Iterate Tech Academy's flagship hands-on beginner-to-builder bootcamp—building directly on the proven success of Tech Bridge 1.0, where 50 beginners went from zero background to shipping real projects.
+            </p>
+
+            <!-- Architectural Visual Diagram Card -->
+            <div class="mt-6 p-5 rounded-[4px] bg-stone border hairline-light space-y-4">
+              <div class="font-display text-[11px] font-bold tracking-[0.16em] uppercase text-zinc-500">
+                CAMPUS-TO-BUILDER STRUCTURE
+              </div>
+              <div class="space-y-3">
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-[3px] bg-obsidian text-gold font-display text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">01</span>
+                  <div>
+                    <div class="font-display font-bold text-sm text-obsidian">In-Person Kickoff & Orientation</div>
+                    <p class="text-xs text-zinc-600">Physical onboarding session, peer squad pairing, and environment configuration.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-[3px] bg-obsidian text-gold font-display text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">02</span>
+                  <div>
+                    <div class="font-display font-bold text-sm text-obsidian">Intensive Practical Sprint Weeks</div>
+                    <p class="text-xs text-zinc-600">Guided weekly labs, project reviews, and live facilitator office hours.</p>
+                  </div>
+                </div>
+                <div class="flex items-start gap-3">
+                  <span class="w-6 h-6 rounded-[3px] bg-royal text-white font-display text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">03</span>
+                  <div>
+                    <div class="font-display font-bold text-sm text-obsidian">Live Final Hackathon & Demo Day</div>
+                    <p class="text-xs text-zinc-600">Team-based product build pitched live before judges and ecosystem partners.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Priority List CTA (Opens Registration Modal with Tech Bridge 2.0 Pre-selected) -->
+          <div class="mt-8 pt-6 border-t hairline-light">
+            <div class="text-xs text-zinc-500 mb-4">
+              Reserve priority consideration ahead of campus venue & date announcements.
+            </div>
+            <button
+              onclick="openRegistrationModal('Tech Bridge 2.0', 'General Tech Foundations')"
+              class="w-full px-6 py-3.5 rounded-[4px] bg-obsidian hover:bg-royal text-white font-display text-xs font-bold tracking-[0.12em] uppercase transition-all cursor-pointer"
+            >
+              Join Tech Bridge 2.0 Priority List →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       8. COMPLETE 9-BENEFIT STUDENT STACK GRID
+       ===================================================================== -->
+  <section id="benefits" class="bg-obsidian text-white border-b hairline-dark py-20 lg:py-28">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-12 border-b hairline-dark reveal-up">
+        <div>
+          <div class="font-display text-[11px] font-bold tracking-[0.2em] uppercase text-gold mb-3">
+            STUDENT VALUE STACK // 9 INCLUDED BENEFITS
+          </div>
+          <h2 class="font-display font-bold text-3xl sm:text-5xl tracking-tightest text-white">
+            Everything unlocked when you join our cohort.
+          </h2>
+        </div>
+        <p class="max-w-md text-sm text-slateSoft">
+          We go far beyond weekly classes—giving you the community, mentorship, career positioning, and starter tools needed to thrive in tech.
+        </p>
+      </div>
+
+      <!-- 9 Concrete Student Benefits Grid -->
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal-up">
+        <!-- Benefit 1 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">01</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">LIVE INSTRUCTION</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">10 Weeks of Live, Interactive Classes</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Learn directly from practicing tutors in real time—ask questions on the spot and build alongside peers instead of watching dumped pre-recorded videos.
+          </p>
+        </div>
+
+        <!-- Benefit 2 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">02</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">ON-DEMAND REPLAYS</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Full Class Recordings</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Every live session is recorded and archived so you can revisit complex concepts anytime and never fall behind due to schedule or network interruptions.
+          </p>
+        </div>
+
+        <!-- Benefit 3 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">03</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">LONG-TERM GUIDANCE</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">6 Months of Post-Training Mentorship</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Graduation is only the beginning—receive six full months of structured guidance as you build real projects, apply for roles, and navigate career decisions.
+          </p>
+        </div>
+
+        <!-- Benefit 4 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">04</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">PEER NETWORK</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Dedicated Discord Builder Community</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Plug into an active Discord workspace of fellow builders, accountability partners, and mentors to troubleshoot bugs, share progress, and grow together.
+          </p>
+        </div>
+
+        <!-- Benefit 5 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">05</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">PROOF OF WORK</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Hands-On Portfolio Projects</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Graduate with functional, real-world projects you can demonstrate to clients, founders, and recruiters—because verifiable proof of work beats certificates.
+          </p>
+        </div>
+
+        <!-- Benefit 6 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">06</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">PERSONAL BRANDING</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">LinkedIn Setup & Profile Optimization</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Guided workshops showing you how to structure, position, and optimize your LinkedIn profile so recruiters and collaborators take your work seriously.
+          </p>
+        </div>
+
+        <!-- Benefit 7 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">07</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">CAREER PIPELINE</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Tech Career & Opportunity Alerts</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Direct access to vetted internships, entry-level roles, freelance gigs, scholarships, and fellowships curated and shared inside our builder community.
+          </p>
+        </div>
+
+        <!-- Benefit 8 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">08</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">COMPETITIVE SPRINTS</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Access to Hackathons & Build Challenges</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Team up with fellow builders in the tech ecosystem to compete in hackathons, sharpen your execution speed under pressure, and win prizes.
+          </p>
+        </div>
+
+        <!-- Benefit 9 -->
+        <div class="swiss-card p-6 rounded-[6px] glass-surface border hairline-dark hover:border-gold/60">
+          <div class="flex items-center justify-between mb-4">
+            <span class="px-2.5 py-1 rounded-[3px] bg-royal/30 text-gold font-display text-xs font-bold">09</span>
+            <span class="text-[10px] font-display uppercase tracking-widest text-slateSoft">ZERO-TO-ONE TOOLKIT</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-white">Beginner Starter Kit & Resource Vault</h3>
+          <p class="text-xs sm:text-sm text-slateSoft mt-2 leading-relaxed">
+            Curated software tools, templates, learning roadmaps, and setup guides so even if you are starting from zero, you are never stranded.
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Cohort CTA Bar -->
+      <div class="mt-14 p-6 sm:p-8 rounded-[6px] bg-gradient-to-r from-royalDark via-royal to-royalDark border border-purple-400/25 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 reveal-up">
+        <div>
+          <div class="font-display text-xs font-bold uppercase tracking-[0.18em] text-gold">
+            READY TO START BUILDING?
+          </div>
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-white mt-1">
+            Reserve your priority seat for the Jan/Feb 2027 intake.
+          </h3>
+        </div>
+        <button
+          onclick="openRegistrationModal('Upskill 1.0 — Jan/Feb 2027', 'AI Automation')"
+          class="w-full sm:w-auto px-6 py-3.5 rounded-[4px] bg-gold hover:bg-amber-400 text-obsidian font-display text-xs font-bold tracking-[0.12em] uppercase transition-all shrink-0 cursor-pointer"
+        >
+          Apply Now →
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       9. FOOTER + ITERATECH AGENCY ATTRIBUTION BAR
+       ===================================================================== -->
+  <footer class="bg-charcoal text-slateSoft border-t hairline-dark">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-14 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <!-- Brand Summary Column -->
+      <div class="md:col-span-5 space-y-4">
+        <div class="flex items-center gap-3">
+          <svg class="w-9 h-9 shrink-0 rounded-[7px] shadow-md shadow-royal/40" viewBox="0 0 100 100" role="img" aria-label="Iterate Tech Academy Logo">
+            <use href="#ita-logo" />
+          </svg>
+          <div>
+            <div class="font-display font-bold text-lg text-white tracking-tight leading-none">
+              Iterate <span class="text-gold">Tech</span> Academy
+            </div>
+            <div class="text-[10px] tracking-[0.18em] text-slateSoft uppercase mt-1">
+              Learn. Build. Grow.
+            </div>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slateSoft max-w-sm leading-relaxed">
+          Practical, hands-on tech education designed to move beginners from zero experience to demonstrable skills, working portfolio projects, and long-term career mentorship.
+        </p>
+        <div class="text-xs text-zinc-400">
+          Email: <a href="mailto:support@iteratetechacademy.xyz" class="text-zinc-200 hover:text-gold transition-colors">support@iteratetechacademy.xyz</a>
+        </div>
+      </div>
+
+      <!-- Quick Navigation Column -->
+      <div class="md:col-span-3 space-y-2.5 text-xs">
+        <div class="font-display font-bold uppercase tracking-[0.16em] text-white mb-3">Quick Links</div>
+        <a href="#programs" class="block hover:text-white transition-colors">Upskill 1.0 (Jan/Feb 2027)</a>
+        <a href="#programs" class="block hover:text-white transition-colors">Tech Bridge 2.0</a>
+        <a href="#pipeline" class="block hover:text-white transition-colors">4-Stage Learning Pipeline</a>
+        <a href="#benefits" class="block hover:text-white transition-colors">9 Student Benefits</a>
+      </div>
+
+      <!-- Community & Ecosystem Column -->
+      <div class="md:col-span-4 space-y-2.5 text-xs">
+        <div class="font-display font-bold uppercase tracking-[0.16em] text-white mb-3">Community & Partnerships</div>
+        <a href="https://whatsapp.com/channel/0029Vb7XFJgHVvTWaqSRt40f" target="_blank" rel="noopener noreferrer" class="block text-gold hover:underline">
+          Official WhatsApp Channel ↗
         </a>
-      </aside>
-    </div>
-  </section>
-
-  <!-- 4 Specialization Tracks -->
-  <section id="tracks" class="tracks-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Curriculum Tracks</span>
-        <h2>Choose Your Specialization Track</h2>
-        <p>Select your preferred track on the registration page. Every track combines structured weekly instruction with hands-on assignments and a capstone project.</p>
-      </div>
-
-      <div class="tracks-grid">
-        <!-- Track 1: Data Analytics -->
-        <article class="track-card">
-          <div>
-            <div class="track-top">
-              <div class="track-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-              </div>
-              <span class="track-duration">9 Weeks &bull; Virtual</span>
-            </div>
-            <h3>Data Analytics</h3>
-            <p>Learn how to clean, analyze, and transform raw datasets into actionable business insights and executive dashboards.</p>
-            <div class="skill-tags">
-              <span>Microsoft Excel</span>
-              <span>SQL Queries</span>
-              <span>Power BI / Tableau</span>
-              <span>Data Storytelling</span>
-            </div>
-          </div>
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-purple">
-            Enroll in Data Analytics &mdash; &#8358;10,200
-          </a>
-        </article>
-
-        <!-- Track 2: Cybersecurity -->
-        <article class="track-card">
-          <div>
-            <div class="track-top">
-              <div class="track-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-              </div>
-              <span class="track-duration">9 Weeks &bull; Virtual</span>
-            </div>
-            <h3>Cybersecurity</h3>
-            <p>Understand modern digital threats, network defense architectures, vulnerability assessment, and core security operations.</p>
-            <div class="skill-tags">
-              <span>Network Security</span>
-              <span>Threat Analysis</span>
-              <span>Linux &amp; OWASP</span>
-              <span>Vulnerability Labs</span>
-            </div>
-          </div>
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-purple">
-            Enroll in Cybersecurity &mdash; &#8358;10,200
-          </a>
-        </article>
-
-        <!-- Track 3: Web3 Fundamentals -->
-        <article class="track-card">
-          <div>
-            <div class="track-top">
-              <div class="track-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-              </div>
-              <span class="track-duration">9 Weeks &bull; Virtual</span>
-            </div>
-            <h3>Web3 Fundamentals</h3>
-            <p>Master blockchain architecture, smart contract mechanics, decentralized applications (dApps), wallets, and Web3 safety.</p>
-            <div class="skill-tags">
-              <span>Blockchain Basics</span>
-              <span>Smart Contracts</span>
-              <span>DeFi &amp; dApps</span>
-              <span>Wallet Security</span>
-            </div>
-          </div>
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-purple">
-            Enroll in Web3 Fundamentals &mdash; &#8358;10,200
-          </a>
-        </article>
-
-        <!-- Track 4: AI Automation -->
-        <article class="track-card">
-          <div>
-            <div class="track-top">
-              <div class="track-icon" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-              </div>
-              <span class="track-duration">9 Weeks &bull; Virtual</span>
-            </div>
-            <h3>AI Automation</h3>
-            <p>Design intelligent workflows, custom AI assistants, and automated business systems using modern LLMs and no-code tools.</p>
-            <div class="skill-tags">
-              <span>Prompt Engineering</span>
-              <span>AI Agents</span>
-              <span>Workflow Automation</span>
-              <span>API Integrations</span>
-            </div>
-          </div>
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-purple">
-            Enroll in AI Automation &mdash; &#8358;10,200
-          </a>
-        </article>
+        <button onclick="openModal('partnerModal')" class="block text-left hover:text-white transition-colors cursor-pointer">
+          Partner With Us (NIMechE SC UNN • NUESA UNN)
+        </button>
+        <button onclick="openRegistrationModal('Upskill 1.0 — Jan/Feb 2027', 'AI Automation')" class="block text-left hover:text-white transition-colors cursor-pointer">
+          Apply for Jan/Feb 2027 Cohort
+        </button>
       </div>
     </div>
-  </section>
 
-  <!-- How It Works -->
-  <section id="format">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Learning Experience</span>
-        <h2>How UPSKILL 1.0 Works</h2>
-        <p>Built for students, graduates, and career switchers looking for structured, practical guidance without overwhelming theory.</p>
-      </div>
-
-      <div class="steps-grid">
-        <div class="step-card">
-          <div class="step-num">01</div>
-          <h3>Register &amp; Onboard</h3>
-          <p>Complete your &#8358;10,200 registration on Paystack, pick your track, and join our private Discord server immediately.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">02</div>
-          <h3>Live Weekly Classes</h3>
-          <p>Attend structured live virtual classes starting <strong>10 Dec. 2026</strong>, complete with session recordings and resources.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">03</div>
-          <h3>Build Real Projects</h3>
-          <p>Apply every lesson through weekly practical tasks and a final capstone project reviewed by your track tutor.</p>
-        </div>
-        <div class="step-card">
-          <div class="step-num">04</div>
-          <h3>Graduate Certified</h3>
-          <p>Earn your official Iterate Tech Academy certificate and showcase your completed portfolio on LinkedIn and GitHub.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Tuition Section -->
-  <section id="tuition" class="tuition-section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">Tuition &amp; Enrollment</span>
-        <h2>Simple, Accessible Pricing</h2>
-        <p>One transparent commitment fee covers your entire 9-week training, mentorship, community access, and certification.</p>
-      </div>
-
-      <div class="pricing-box">
-        <div class="pricing-details">
-          <h3>UPSKILL 1.0 Full Program Access</h3>
-          <p>Subsidized cohort tuition designed to make practical digital skills accessible to driven learners.</p>
-          <ul class="pricing-perks">
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              9 weeks of live, instructor-led virtual training
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Full access to session replays, guides &amp; datasets
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Dedicated Discord workspace &amp; tutor feedback
-            </li>
-            <li>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-              Portfolio-ready capstone project &amp; certificate
-            </li>
-          </ul>
+    <!-- Bottom Prominent Agency Credit Bar: Built and maintained by Iteratech -->
+    <div class="border-t hairline-dark bg-obsidian">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="text-xs text-zinc-500">
+          © 2027 Iterate Tech Academy. All rights reserved.
         </div>
 
-        <div class="pricing-cta-panel">
-          <span class="price-label">One-Time Tuition</span>
-          <div class="price-amount">&#8358;10,200</div>
-          <p class="price-note">Deadline: <strong>1 Dec. 2026</strong> &bull; Starts <strong>10 Dec. 2026</strong></p>
-          <a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
-            Pay &#8358;10,200 via Paystack &rarr;
-          </a>
-          <span class="paystack-trust">100% Secure Checkout &bull; Limited Slots Available</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ Section -->
-  <section id="faq">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-eyebrow">FAQ</span>
-        <h2>Frequently Asked Questions</h2>
-        <p>Everything you need to know before securing your slot for UPSKILL 1.0.</p>
-      </div>
-
-      <div class="faq-list">
-        <div class="faq-item active">
-          <button class="faq-question" type="button">
-            <span>Do I need prior coding or technical experience to join?</span>
-            <span class="icon">+</span>
+        <!-- Prominent Iteratech Agency Badge + Trigger Button -->
+        <div class="flex flex-wrap items-center justify-center gap-3">
+          <div class="flex items-center gap-2.5 text-xs text-zinc-200">
+            <svg class="w-5 h-5 rounded-[4px] shrink-0" viewBox="0 0 100 100" aria-hidden="true">
+              <use href="#ita-logo" />
+            </svg>
+            <span>Built and maintained by <strong class="font-display text-white tracking-wide">Iteratech</strong></span>
+          </div>
+          <button
+            onclick="openModal('iteratechModal')"
+            class="px-3.5 py-2 rounded-[4px] bg-royal/30 hover:bg-royal text-white border border-royal/70 hover:border-gold font-display text-[11px] font-bold uppercase tracking-wider transition-all cursor-pointer"
+          >
+            Build With Iteratech →
           </button>
-          <div class="faq-answer">
-            No prior coding experience is required. All four tracks start from foundational concepts and build step-by-step into practical, real-world tools. You only need a laptop or smartphone with reliable internet access and the commitment to practice.
-          </div>
         </div>
-
-        <div class="faq-item">
-          <button class="faq-question" type="button">
-            <span>What happens immediately after I pay &#8358;10,200 on Paystack?</span>
-            <span class="icon">+</span>
-          </button>
-          <div class="faq-answer">
-            On the Paystack checkout page, you will enter your full name, email address, phone number, and select your chosen track. Once payment clears, you receive an instant Paystack receipt and onboarding access into our Discord community ahead of the 10 Dec. 2026 kickoff.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" type="button">
-            <span>How are the classes delivered, and what if I miss a session?</span>
-            <span class="icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Classes are hosted live online on flexible schedules tailored for students and working professionals. Every live session is recorded and uploaded for enrolled students so you can review lessons at your own pace.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" type="button">
-            <span>When is the registration deadline and when do classes start?</span>
-            <span class="icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Registration closes on <strong>1 Dec. 2026</strong> (or earlier once cohort slots are filled), and classes officially begin on <strong>10 Dec. 2026</strong> for 9 consecutive weeks.
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question" type="button">
-            <span>Will I receive a certificate at the end of the program?</span>
-            <span class="icon">+</span>
-          </button>
-          <div class="faq-answer">
-            Yes. Students who complete their weekly assignments and submit their final capstone project earn an official Iterate Tech Academy Certificate of Completion.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer id="contact">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="#" class="brand">
-            <div class="brand-logo-box" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <polygon points="48,10 10,48 30,68 46,68 26,48 48,26" fill="#F5A623" />
-                <polygon points="54,32 74,52 52,74 52,90 90,52 70,32" fill="#FFFFFF" />
-                <polygon points="45,46 53,46 53,54" fill="#F5A623" />
-              </svg>
-            </div>
-            <div class="brand-text">
-              <span class="brand-name">Iterate Tech</span>
-              <span class="brand-sub">Academy</span>
-            </div>
-          </a>
-          <p class="footer-desc">
-            Bridging the gap between theoretical learning and industry-ready digital skills through practical, mentor-led cohorts.
-          </p>
-
-          <!-- Social Media Links -->
-          <div class="social-row">
-            <!-- X (Twitter) -->
-            <a href="https://x.com/iterate_tech" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Iterate Tech on X">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <!-- LinkedIn -->
-            <a href="https://www.linkedin.com/company/iterate-tech/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Iterate Tech on LinkedIn">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
-            </a>
-            <!-- Instagram -->
-            <a href="https://www.instagram.com/iterate_tech_academy" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Iterate Tech Academy on Instagram">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <!-- Facebook -->
-            <a href="https://www.facebook.com/profile.php?id=61595976703834" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Iterate Tech Academy on Facebook">
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg>
-            </a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h4>Program Links</h4>
-          <ul class="footer-links">
-            <li><a href="#tracks">Specialization Tracks</a></li>
-            <li><a href="#format">How UPSKILL 1.0 Works</a></li>
-            <li><a href="#tuition">Tuition &amp; Dates</a></li>
-            <li><a href="#faq">Frequently Asked Questions</a></li>
-            <li><a href="https://paystack.shop/pay/upskill-registration" target="_blank" rel="noopener noreferrer">Paystack Registration Portal</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Contact &amp; Inquiries</h4>
-          <div class="contact-item">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-            <a href="tel:+2349166478923">+234 916 647 8923</a>
-          </div>
-          <div class="contact-item">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-            <a href="mailto:support@iteratetechacademy.xyz">support@iteratetechacademy.xyz</a>
-          </div>
-          <p style="font-size: 0.84rem; color: rgba(255, 255, 255, 0.6); margin-top: 14px;">
-            Cohort Start: <strong style="color: #fff;">10 Dec. 2026</strong><br />
-            Registration Closes: <strong style="color: #FFB73B;">1 Dec. 2026</strong>
-          </p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <span>&copy; 2026 Iterate Tech Academy. All rights reserved.</span>
-        <span>iteratetechacademy.xyz</span>
       </div>
     </div>
   </footer>
 
-  <!-- Lightweight FAQ Toggle Script -->
+  <!-- =====================================================================
+       10. LIVE WEB3FORMS-CONNECTED MODALS
+       ===================================================================== -->
+  <div id="modal-backdrop" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+
+    <!-- ===================================================================
+         MODAL 1: STUDENT REGISTRATION MODAL (2-STEP FLOW -> WEB3FORMS -> WHATSAPP CHANNEL)
+         =================================================================== -->
+    <div id="registrationModal" class="modal-panel hidden w-full max-w-lg rounded-[6px] bg-charcoal border hairline-dark text-white p-6 sm:p-8 relative shadow-2xl my-auto">
+      <button onclick="closeAllModals()" aria-label="Close Modal" class="absolute top-5 right-5 w-8 h-8 flex items-center justify-center rounded-[4px] text-slateSoft hover:text-white hover:bg-white/10 font-display text-sm cursor-pointer">✕</button>
+
+      <!-- Step Indicator -->
+      <div class="flex items-center gap-2 text-[11px] font-display uppercase tracking-[0.16em] text-gold mb-2">
+        <span>COHORT APPLICATION</span>
+        <span>•</span>
+        <span id="reg-step-label">STEP 1 OF 2</span>
+      </div>
+
+      <!-- STEP 1: Student Application Fields -->
+      <form id="reg-step-1" onsubmit="goToRegStep2(event)" class="space-y-4">
+        <h3 class="font-display font-bold text-2xl text-white">Reserve Your Cohort Seat</h3>
+        <p class="text-xs text-slateSoft">
+          Fill in your details below to review your scholarship allocation and lock in priority consideration.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Select Program *</label>
+            <select id="reg-program" name="program" onchange="syncTrackOptions()" class="w-full px-3 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-xs sm:text-sm text-white focus:outline-none focus:border-gold">
+              <option value="Upskill 1.0 — Jan/Feb 2027">Upskill 1.0 — Jan/Feb 2027</option>
+              <option value="Tech Bridge 2.0">Tech Bridge 2.0</option>
+            </select>
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Select Track *</label>
+            <select id="reg-track" name="track" class="w-full px-3 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-xs sm:text-sm text-white focus:outline-none focus:border-gold">
+              <option value="AI Automation">AI Automation</option>
+              <option value="Data Analysis">Data Analysis</option>
+              <option value="Cybersecurity">Cybersecurity</option>
+              <option value="Web 3">Web 3</option>
+              <option value="General Tech Foundations">General Tech Foundations</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Full Name *</label>
+          <input id="reg-name" type="text" required placeholder="e.g. Chinedu Okafor" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Email Address *</label>
+            <input id="reg-email" type="email" required placeholder="you@example.com" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">WhatsApp Phone Number *</label>
+            <input id="reg-phone" type="tel" required placeholder="+234 800 000 0000" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Current Skill Level *</label>
+          <select id="reg-level" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold">
+            <option value="Complete Beginner">Complete Beginner</option>
+            <option value="Some Basics">Some Basics</option>
+            <option value="Intermediate">Intermediate</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Primary Learning Goal (Optional)</label>
+          <input id="reg-goal" type="text" placeholder="e.g. Build portfolio projects, land an internship, automate workflows..." class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+        </div>
+
+        <button type="submit" class="w-full mt-1 px-5 py-3.5 rounded-[4px] bg-royal hover:bg-royalBright text-white font-display text-xs font-bold uppercase tracking-[0.12em] transition-all cursor-pointer">
+          Continue to Scholarship & Cohort Details →
+        </button>
+      </form>
+
+      <!-- STEP 2: Scholarship & Cohort Details (Revealed Only Here) + Live Web3Forms Submission -->
+      <div id="reg-step-2" class="hidden space-y-5">
+        <h3 class="font-display font-bold text-2xl text-white">Scholarship & Cohort Details</h3>
+
+        <!-- Applicant Summary Box -->
+        <div class="p-4 rounded-[4px] bg-obsidian border hairline-dark space-y-2 text-xs">
+          <div class="flex justify-between gap-2 text-slateSoft">
+            <span>Applicant:</span>
+            <span id="summary-name" class="text-white font-semibold text-right">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-slateSoft">
+            <span>Program:</span>
+            <span id="summary-program" class="text-white font-semibold text-right">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-slateSoft">
+            <span>Selected Track:</span>
+            <span id="summary-track" class="text-gold font-semibold text-right">—</span>
+          </div>
+          <div class="flex justify-between gap-2 text-slateSoft pt-2 border-t hairline-dark">
+            <span>Standard Course Tuition:</span>
+            <span class="line-through text-zinc-500">₦215,500</span>
+          </div>
+          <div class="flex justify-between gap-2 text-emerald-400 font-semibold">
+            <span>Iterate Tech Scholarship:</span>
+            <span>100% Tuition Covered</span>
+          </div>
+        </div>
+
+        <!-- Scholarship & Zero-Upfront-Payment Explanation -->
+        <div class="p-4 rounded-[4px] bg-royal/20 border border-royal/60 space-y-2 text-xs text-zinc-200 leading-relaxed">
+          <div class="font-display font-bold uppercase tracking-wider text-gold">
+            How Your Seat & Scholarship Work
+          </div>
+          <p>
+            Your full course tuition (worth <strong>₦215,500</strong>) is 100% covered under our cohort scholarship, with only a one-time commitment/onboarding fee confirmed upon admission.
+          </p>
+          <p class="text-white font-medium">
+            No payment is required right now to submit this application and reserve priority consideration.
+          </p>
+        </div>
+
+        <!-- Inline Error Alert -->
+        <div id="reg-error" class="hidden p-3 rounded-[4px] bg-red-500/15 border border-red-500/40 text-xs text-red-200"></div>
+
+        <div class="flex flex-col sm:flex-row gap-3">
+          <button type="button" onclick="backToRegStep1()" class="px-4 py-3 rounded-[4px] border hairline-dark text-xs font-display uppercase text-slateSoft hover:text-white cursor-pointer">
+            ← Edit Details
+          </button>
+          <button
+            id="reg-submit-btn"
+            type="button"
+            onclick="submitStudentRegistration()"
+            class="flex-1 px-5 py-3.5 rounded-[4px] bg-gold hover:bg-amber-400 text-obsidian font-display text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span>Complete Application</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- STEP 3: Celebratory Confirmation + Official WhatsApp Channel CTA -->
+      <div id="reg-step-3" class="hidden space-y-4 text-center py-3">
+        <div class="w-14 h-14 rounded-full bg-emerald-500/20 border border-emerald-500/50 text-emerald-400 flex items-center justify-center mx-auto font-display font-bold text-2xl">
+          ✓
+        </div>
+        <div class="font-display text-[11px] font-bold uppercase tracking-[0.18em] text-gold">
+          APPLICATION RECEIVED
+        </div>
+        <h3 class="font-display font-bold text-2xl text-white">You're on the Priority List!</h3>
+        <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+          Thank you, <strong id="confirm-name" class="text-white"></strong>. Your registration for <strong id="confirm-program" class="text-gold"></strong> (<span id="confirm-track" class="text-white"></span>) has been saved with our admissions team.
+        </p>
+        <p class="text-xs text-zinc-300 leading-relaxed">
+          Tap below to join our official WhatsApp Channel now so you don't miss onboarding dates, starter resources, and cohort announcements:
+        </p>
+        <div class="pt-2 flex flex-col gap-3">
+          <a
+            href="https://whatsapp.com/channel/0029Vb7XFJgHVvTWaqSRt40f"
+            target="_blank"
+            rel="noopener"
+            class="w-full px-5 py-3.5 rounded-[4px] bg-emerald-600 hover:bg-emerald-500 text-white font-display text-xs font-bold uppercase tracking-wider transition-all shadow-lg"
+          >
+            Join Our Official WhatsApp Channel ↗
+          </a>
+          <button onclick="closeAllModals()" class="text-xs text-slateSoft hover:text-white py-1.5 cursor-pointer">
+            Return to Landing Page
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         MODAL 2: ECOSYSTEM PARTNER & SPONSORSHIP MODAL (WEB3FORMS)
+         =================================================================== -->
+    <div id="partnerModal" class="modal-panel hidden w-full max-w-lg rounded-[6px] bg-charcoal border hairline-dark text-white p-6 sm:p-8 relative shadow-2xl my-auto">
+      <button onclick="closeAllModals()" aria-label="Close Modal" class="absolute top-5 right-5 w-8 h-8 flex items-center justify-center rounded-[4px] text-slateSoft hover:text-white hover:bg-white/10 font-display text-sm cursor-pointer">✕</button>
+      <div class="font-display text-[11px] font-bold uppercase tracking-[0.18em] text-gold mb-2">ECOSYSTEM & SPONSORSHIP</div>
+
+      <form id="partner-form" onsubmit="submitPartnerForm(event)" class="space-y-4">
+        <h3 class="font-display font-bold text-2xl text-white">Partner With Iterate Tech Academy</h3>
+        <p class="text-xs text-slateSoft">
+          Collaborate with us across student chapters, tech hubs, cohort sponsorships, or hackathon challenges.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Organization / Association *</label>
+            <input id="partner-org" type="text" required placeholder="e.g. NACOS UNN / Tech Hub" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Contact Person Name *</label>
+            <input id="partner-contact" type="text" required placeholder="Your Full Name" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Email Address *</label>
+            <input id="partner-email" type="email" required placeholder="partner@organization.org" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">WhatsApp / Phone Number *</label>
+            <input id="partner-phone" type="tel" required placeholder="+234 800 000 0000" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Partnership Type *</label>
+          <select id="partner-type" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold">
+            <option value="Campus Association / Student Chapter">Campus Association / Student Chapter</option>
+            <option value="Tech Community / Innovation Hub">Tech Community / Innovation Hub</option>
+            <option value="Cohort Sponsor">Cohort Sponsor</option>
+            <option value="Hackathon / Career Partner">Hackathon / Career Partner</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Collaboration Message *</label>
+          <textarea id="partner-message" rows="3" required placeholder="Tell us how you'd like to collaborate with Iterate Tech Academy..." class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold"></textarea>
+        </div>
+
+        <div id="partner-error" class="hidden p-3 rounded-[4px] bg-red-500/15 border border-red-500/40 text-xs text-red-200"></div>
+
+        <button id="partner-submit-btn" type="submit" class="w-full px-5 py-3.5 rounded-[4px] bg-gold hover:bg-amber-400 text-obsidian font-display text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer">
+          <span>Submit Partnership Inquiry</span>
+          <span>→</span>
+        </button>
+      </form>
+
+      <div id="partner-success" class="hidden text-center py-6 space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 border border-emerald-500/50 text-emerald-400 flex items-center justify-center mx-auto font-display font-bold text-xl">✓</div>
+        <div class="text-gold font-display font-bold text-2xl">Partnership Inquiry Sent!</div>
+        <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+          Thank you for reaching out. Our partnerships team has received your proposal and will respond shortly.
+        </p>
+        <button onclick="closeAllModals()" class="mt-2 px-6 py-2.5 rounded-[4px] bg-royal text-white text-xs font-display font-bold uppercase tracking-wider cursor-pointer">Done</button>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         MODAL 3: ITERATECH AGENCY INQUIRY MODAL (WEB3FORMS)
+         =================================================================== -->
+    <div id="iteratechModal" class="modal-panel hidden w-full max-w-lg rounded-[6px] bg-charcoal border border-royal/70 text-white p-6 sm:p-8 relative shadow-2xl my-auto">
+      <button onclick="closeAllModals()" aria-label="Close Modal" class="absolute top-5 right-5 w-8 h-8 flex items-center justify-center rounded-[4px] text-slateSoft hover:text-white hover:bg-white/10 font-display text-sm cursor-pointer">✕</button>
+      <div class="font-display text-[11px] font-bold uppercase tracking-[0.18em] text-gold mb-2">ITERATECH DIGITAL STUDIO</div>
+
+      <form id="agency-form" onsubmit="submitAgencyForm(event)" class="space-y-4">
+        <h3 class="font-display font-bold text-2xl text-white">Build With Iteratech</h3>
+        <p class="text-xs text-slateSoft">
+          Want a high-converting, motion-driven landing page or web platform like this for your brand or startup? Tell us about your project below.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Your Name *</label>
+            <input id="agency-name" type="text" required placeholder="Your Full Name" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Brand / Business Name *</label>
+            <input id="agency-brand" type="text" required placeholder="Company or Project Name" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Email Address *</label>
+            <input id="agency-email" type="email" required placeholder="you@company.com" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">WhatsApp Number *</label>
+            <input id="agency-phone" type="tel" required placeholder="+234 800 000 0000" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Project Type *</label>
+          <select id="agency-type" class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold">
+            <option value="Motion-Driven Landing Page">Motion-Driven Landing Page</option>
+            <option value="Full Business Website">Full Business Website</option>
+            <option value="Custom Web Application">Custom Web Application</option>
+            <option value="UI/UX Redesign">UI/UX Redesign</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block font-display text-[11px] uppercase tracking-wider text-zinc-200 mb-1.5">Project Brief & Timeline *</label>
+          <textarea id="agency-brief" rows="3" required placeholder="Describe what you're building, target launch timeline, and key goals..." class="w-full px-3.5 py-2.5 rounded-[4px] bg-obsidian border hairline-dark text-sm text-white focus:outline-none focus:border-gold"></textarea>
+        </div>
+
+        <div id="agency-error" class="hidden p-3 rounded-[4px] bg-red-500/15 border border-red-500/40 text-xs text-red-200"></div>
+
+        <button id="agency-submit-btn" type="submit" class="w-full px-5 py-3.5 rounded-[4px] bg-royal hover:bg-royalBright text-white font-display text-xs font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer">
+          <span>Send Project Brief to Iteratech</span>
+          <span>→</span>
+        </button>
+      </form>
+
+      <div id="agency-success" class="hidden text-center py-6 space-y-3">
+        <div class="w-12 h-12 rounded-full bg-emerald-500/20 border border-emerald-500/50 text-emerald-400 flex items-center justify-center mx-auto font-display font-bold text-xl">✓</div>
+        <div class="text-gold font-display font-bold text-2xl">Brief Received by Iteratech!</div>
+        <p class="text-xs sm:text-sm text-slateSoft leading-relaxed">
+          Our design & engineering studio has received your project brief and will contact you on WhatsApp or email shortly.
+        </p>
+        <button onclick="closeAllModals()" class="mt-2 px-6 py-2.5 rounded-[4px] bg-gold text-obsidian text-xs font-display font-bold uppercase tracking-wider cursor-pointer">Close Window</button>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- =====================================================================
+       JAVASCRIPT: PRELOADER, 3D MODULAR CUBE ENGINE, INTERACTIVITY & WEB3FORMS
+       ===================================================================== -->
   <script>
-    document.querySelectorAll('.faq-question').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var item = btn.parentElement;
-        item.classList.toggle('active');
-      });
+    const WEB3FORMS_ACCESS_KEY = '01756ee6-b896-4c6e-904f-70c429447aea';
+    const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+    let currentSelectedTrackName = 'AI Automation';
+
+    // -----------------------------------------------------------------------
+    // 1. ARCHITECTURAL PRELOADER & CURTAIN REVEAL (WITH GUARANTEED FALLBACK)
+    // -----------------------------------------------------------------------
+    let preloaderDismissed = false;
+    function dismissPreloader() {
+      if (preloaderDismissed) return;
+      preloaderDismissed = true;
+
+      const preloader = document.getElementById('preloader');
+      const topPanel = document.getElementById('preloader-top');
+      const bottomPanel = document.getElementById('preloader-bottom');
+      const emblem = document.getElementById('preloader-emblem');
+
+      if (!preloader) return;
+
+      if (emblem) {
+        emblem.style.opacity = '0';
+        emblem.style.transform = 'scale(0.92)';
+      }
+
+      setTimeout(() => {
+        if (topPanel) topPanel.style.transform = 'translateY(-100%)';
+        if (bottomPanel) bottomPanel.style.transform = 'translateY(100%)';
+        preloader.style.pointerEvents = 'none';
+      }, 180);
+
+      setTimeout(() => {
+        preloader.style.display = 'none';
+      }, 920);
+    }
+
+    window.addEventListener('load', () => {
+      setTimeout(dismissPreloader, 850);
     });
+    setTimeout(dismissPreloader, 1800);
+
+    // -----------------------------------------------------------------------
+    // 2. MOBILE NAVIGATION DRAWER
+    // -----------------------------------------------------------------------
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (mobileMenuBtn && mobileMenu) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      mobileMenu.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+        });
+      });
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. INTERACTIVE THREE.JS 3x3x3 MODULAR CUBE MATRIX
+    // -----------------------------------------------------------------------
+    function initHeroCube() {
+      const wrapper = document.getElementById('cube-canvas-wrapper');
+      const canvas = document.getElementById('hero-cube-canvas');
+      const fallback = document.getElementById('webgl-fallback');
+
+      if (!wrapper || !canvas || typeof THREE === 'undefined') {
+        if (fallback) fallback.classList.remove('hidden');
+        if (canvas) canvas.classList.add('hidden');
+        return;
+      }
+
+      let renderer;
+      try {
+        renderer = new THREE.WebGLRenderer({
+          canvas: canvas,
+          antialias: true,
+          alpha: true,
+          powerPreference: 'high-performance'
+        });
+      } catch (err) {
+        if (fallback) fallback.classList.remove('hidden');
+        canvas.classList.add('hidden');
+        return;
+      }
+
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(40, 1, 0.1, 100);
+      camera.position.set(0, 0, 8.2);
+
+      // Lighting: Clean Architectural Studio Setup
+      const ambientLight = new THREE.AmbientLight(0xffffff, 0.75);
+      scene.add(ambientLight);
+
+      const purpleKeyLight = new THREE.DirectionalLight(0xa855f7, 1.8);
+      purpleKeyLight.position.set(5, 6, 7);
+      scene.add(purpleKeyLight);
+
+      const goldRimLight = new THREE.DirectionalLight(0xf8a92c, 1.35);
+      goldRimLight.position.set(-6, -4, 5);
+      scene.add(goldRimLight);
+
+      // 3x3x3 Modular Cube Group
+      const clusterGroup = new THREE.Group();
+      scene.add(clusterGroup);
+
+      const boxGeo = new THREE.BoxGeometry(0.72, 0.72, 0.72);
+      const edgesGeo = new THREE.EdgesGeometry(boxGeo);
+
+      const matDark = new THREE.MeshStandardMaterial({
+        color: 0x161026,
+        roughness: 0.35,
+        metalness: 0.55
+      });
+      const matRoyal = new THREE.MeshStandardMaterial({
+        color: 0x54247a,
+        roughness: 0.3,
+        metalness: 0.45
+      });
+      const matGold = new THREE.MeshStandardMaterial({
+        color: 0xf8a92c,
+        roughness: 0.25,
+        metalness: 0.5
+      });
+
+      const edgeLineDark = new THREE.LineBasicMaterial({ color: 0x7c3aed, transparent: true, opacity: 0.45 });
+      const edgeLineGold = new THREE.LineBasicMaterial({ color: 0xfde68a, transparent: true, opacity: 0.75 });
+
+      const subCubes = [];
+      const spacing = 0.86;
+
+      for (let x = -1; x <= 1; x++) {
+        for (let y = -1; y <= 1; y++) {
+          for (let z = -1; z <= 1; z++) {
+            const isGoldAccent = (x === 1 && y === 1 && z === 1) || (x === -1 && y === 0 && z === 1);
+            const isRoyalAccent = (x + y + z) % 2 === 0;
+
+            const material = isGoldAccent ? matGold : (isRoyalAccent ? matRoyal : matDark);
+            const mesh = new THREE.Mesh(boxGeo, material);
+
+            const wire = new THREE.LineSegments(edgesGeo, isGoldAccent ? edgeLineGold : edgeLineDark);
+            mesh.add(wire);
+
+            const basePos = new THREE.Vector3(x * spacing, y * spacing, z * spacing);
+            mesh.position.copy(basePos);
+
+            clusterGroup.add(mesh);
+            subCubes.push({
+              mesh: mesh,
+              basePos: basePos,
+              dir: basePos.clone().normalize()
+            });
+          }
+        }
+      }
+
+      // Initial Tilted Isometric Angle
+      clusterGroup.rotation.set(0.48, -0.62, 0.12);
+
+      // Resize Handler
+      function resizeRenderer() {
+        const width = wrapper.clientWidth || 360;
+        const height = wrapper.clientHeight || 360;
+        camera.aspect = width / height;
+        camera.updateProjectionMatrix();
+        renderer.setSize(width, height, false);
+      }
+      resizeRenderer();
+      window.addEventListener('resize', resizeRenderer);
+
+      // Pointer & Touch Interaction
+      let targetRotX = 0.48;
+      let targetRotY = -0.62;
+      let isDragging = false;
+      let prevPointerX = 0;
+      let prevPointerY = 0;
+
+      wrapper.addEventListener('pointerdown', (e) => {
+        isDragging = true;
+        prevPointerX = e.clientX;
+        prevPointerY = e.clientY;
+      });
+
+      window.addEventListener('pointerup', () => {
+        isDragging = false;
+      });
+
+      wrapper.addEventListener('pointermove', (e) => {
+        const rect = wrapper.getBoundingClientRect();
+        if (isDragging) {
+          const dx = e.clientX - prevPointerX;
+          const dy = e.clientY - prevPointerY;
+          targetRotY += dx * 0.008;
+          targetRotX += dy * 0.008;
+          prevPointerX = e.clientX;
+          prevPointerY = e.clientY;
+        } else {
+          const normX = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+          const normY = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+          targetRotY = -0.62 + normX * 0.35;
+          targetRotX = 0.48 + normY * 0.28;
+        }
+      });
+
+      // Scroll-Driven Expansion Factor
+      let scrollExpand = 0;
+      function updateScrollExpand() {
+        const hero = document.getElementById('hero-section');
+        if (!hero) return;
+        const rect = hero.getBoundingClientRect();
+        const progress = Math.min(Math.max(-rect.top / Math.max(rect.height * 0.75, 1), 0), 1);
+        scrollExpand = progress;
+      }
+      window.addEventListener('scroll', updateScrollExpand, { passive: true });
+
+      // Animation Loop
+      let clockTime = 0;
+      function animate() {
+        requestAnimationFrame(animate);
+        clockTime += 0.006;
+
+        if (!isDragging) {
+          targetRotY += 0.0022;
+        }
+
+        clusterGroup.rotation.x += (targetRotX - clusterGroup.rotation.x) * 0.06;
+        clusterGroup.rotation.y += (targetRotY - clusterGroup.rotation.y) * 0.06;
+        clusterGroup.position.y = Math.sin(clockTime * 1.6) * 0.1;
+
+        const expansionAmount = scrollExpand * 0.65;
+        for (let i = 0; i < subCubes.length; i++) {
+          const item = subCubes[i];
+          item.mesh.position.x = item.basePos.x + item.dir.x * expansionAmount;
+          item.mesh.position.y = item.basePos.y + item.dir.y * expansionAmount;
+          item.mesh.position.z = item.basePos.z + item.dir.z * expansionAmount;
+        }
+
+        renderer.render(scene, camera);
+      }
+
+      animate();
+    }
+
+    initHeroCube();
+
+    // -----------------------------------------------------------------------
+    // 4. INTERACTIVE 4-STAGE ISOMETRIC PIPELINE
+    // -----------------------------------------------------------------------
+    const isoStages = {
+      1: {
+        badge: 'Active Stage: 01 Zero-Experience Intake & Onboarding',
+        html: '<strong class="text-obsidian">01 Zero-Experience Intake & Onboarding:</strong> Every learner receives a curated beginner starter kit, environment setup guide, and Discord onboarding before classes begin.',
+        step: 'Stage 01 / 04'
+      },
+      2: {
+        badge: 'Active Stage: 02 10 Weeks Live Interactive Classes',
+        html: '<strong class="text-obsidian">02 10 Weeks Live Interactive Classes:</strong> Weekly tutor-led live classes with real-time Q&amp;A, structured assignments, and full session recordings so you never fall behind.',
+        step: 'Stage 02 / 04'
+      },
+      3: {
+        badge: 'Active Stage: 03 Real Portfolio & Hackathon Builds',
+        html: '<strong class="text-obsidian">03 Real Portfolio &amp; Hackathon Builds:</strong> Apply your skills on practical capstone builds and team hackathon sprints so you graduate with verifiable proof of work.',
+        step: 'Stage 03 / 04'
+      },
+      4: {
+        badge: 'Active Stage: 04 6 Months Career & Builder Mentorship',
+        html: '<strong class="text-obsidian">04 6 Months Career &amp; Builder Mentorship:</strong> Stay plugged into 6 months of post-training mentorship, LinkedIn optimization, and curated internship/role alerts.',
+        step: 'Stage 04 / 04'
+      }
+    };
+
+    function selectIsoStage(stageNum) {
+      const data = isoStages[stageNum];
+      if (!data) return;
+      const badgeEl = document.getElementById('iso-stage-badge');
+      const descEl = document.getElementById('iso-stage-description');
+      if (badgeEl) badgeEl.textContent = data.badge;
+      if (descEl) {
+        descEl.innerHTML = `
+          <p class="text-xs sm:text-sm text-zinc-700">${data.html}</p>
+          <span class="font-display text-[11px] font-bold uppercase tracking-wider text-royal shrink-0">${data.step}</span>
+        `;
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. INTERACTIVE UPSKILL 1.0 TRACK SYLLABUS TABS
+    // -----------------------------------------------------------------------
+    const trackCatalog = {
+      ai: {
+        name: 'AI Automation',
+        title: '01 / AI Automation & Intelligent Workflows',
+        tag: 'Agents • Prompts • Integrations',
+        desc: 'Master workflow automation, autonomous AI agents, prompt engineering, and no-code/low-code API integrations that eliminate repetitive business tasks.',
+        deliverable: 'End-to-end automated workflow & AI assistant pipeline deployed live.'
+      },
+      data: {
+        name: 'Data Analysis',
+        title: '02 / Data Analysis & Business Intelligence',
+        tag: 'Excel • SQL • Python • Dashboards',
+        desc: 'Learn to clean messy datasets, query relational databases with SQL, uncover trends, and build executive-ready visual dashboards that drive decisions.',
+        deliverable: 'Interactive business analytics dashboard & case-study report.'
+      },
+      cyber: {
+        name: 'Cybersecurity',
+        title: '03 / Cybersecurity Foundations & Defense',
+        tag: 'Networking • Threat Analysis • Labs',
+        desc: 'Build strong fundamentals in network security, vulnerability assessment, Linux essentials, threat detection, and defensive security operations.',
+        deliverable: 'Hands-on security audit report & defensive lab simulation.'
+      },
+      web3: {
+        name: 'Web 3',
+        title: '04 / Web 3 & Decentralized Applications',
+        tag: 'Blockchain • Smart Contracts • dApps',
+        desc: 'Understand blockchain architecture, wallets, smart contract fundamentals, and decentralized protocols from first principles to working prototypes.',
+        deliverable: 'Functional Web 3 prototype / smart contract interaction project.'
+      }
+    };
+
+    function selectTrack(trackKey) {
+      const item = trackCatalog[trackKey];
+      if (!item) return;
+
+      currentSelectedTrackName = item.name;
+
+      document.querySelectorAll('.track-tab').forEach((btn) => {
+        btn.classList.remove('bg-royal', 'text-white', 'border-royal');
+        btn.classList.add('bg-white/[0.04]', 'text-zinc-300', 'border', 'hairline-dark');
+      });
+
+      const activeBtn = document.getElementById(`tab-${trackKey}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('bg-white/[0.04]', 'text-zinc-300', 'hairline-dark');
+        activeBtn.classList.add('bg-royal', 'text-white', 'border-royal');
+      }
+
+      const titleEl = document.getElementById('track-title');
+      const tagEl = document.getElementById('track-tag');
+      const descEl = document.getElementById('track-desc');
+      const delivEl = document.getElementById('track-deliverable');
+
+      if (titleEl) titleEl.textContent = item.title;
+      if (tagEl) tagEl.textContent = item.tag;
+      if (descEl) descEl.textContent = item.desc;
+      if (delivEl) {
+        delivEl.innerHTML = `<strong class="text-white">Capstone Build:</strong> ${item.deliverable}`;
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 6. SCROLL REVEAL & IMPACT METRIC COUNT-UP ANIMATION
+    // -----------------------------------------------------------------------
+    function initScrollObservers() {
+      const revealObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      document.querySelectorAll('.reveal-up').forEach((el) => revealObserver.observe(el));
+
+      const countObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const el = entry.target;
+            const target = parseInt(el.getAttribute('data-target') || '0', 10);
+            const duration = 1200;
+            const startTime = performance.now();
+
+            function tick(now) {
+              const elapsed = now - startTime;
+              const progress = Math.min(elapsed / duration, 1);
+              const eased = 1 - Math.pow(1 - progress, 3);
+              el.textContent = Math.round(eased * target).toString();
+              if (progress < 1) {
+                requestAnimationFrame(tick);
+              } else {
+                el.textContent = target.toString();
+              }
+            }
+
+            requestAnimationFrame(tick);
+            countObserver.unobserve(el);
+          });
+        },
+        { threshold: 0.35 }
+      );
+
+      document.querySelectorAll('.count-up').forEach((el) => countObserver.observe(el));
+    }
+
+    initScrollObservers();
+
+    // -----------------------------------------------------------------------
+    // 7. MODAL CONTROLS & 2-STEP STUDENT REGISTRATION FLOW
+    // -----------------------------------------------------------------------
+    function openModal(modalId) {
+      const backdrop = document.getElementById('modal-backdrop');
+      if (!backdrop) return;
+
+      document.querySelectorAll('.modal-panel').forEach((panel) => {
+        panel.classList.add('hidden');
+      });
+
+      const targetPanel = document.getElementById(modalId);
+      if (targetPanel) {
+        targetPanel.classList.remove('hidden');
+      }
+
+      backdrop.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeAllModals() {
+      const backdrop = document.getElementById('modal-backdrop');
+      if (backdrop) backdrop.classList.add('hidden');
+      document.querySelectorAll('.modal-panel').forEach((panel) => {
+        panel.classList.add('hidden');
+      });
+      document.body.style.overflow = '';
+    }
+
+    const modalBackdrop = document.getElementById('modal-backdrop');
+    if (modalBackdrop) {
+      modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === modalBackdrop) {
+          closeAllModals();
+        }
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeAllModals();
+      }
+    });
+
+    function syncTrackOptions() {
+      const programSelect = document.getElementById('reg-program');
+      const trackSelect = document.getElementById('reg-track');
+      if (!programSelect || !trackSelect) return;
+
+      if (programSelect.value === 'Tech Bridge 2.0') {
+        trackSelect.value = 'General Tech Foundations';
+      } else if (trackSelect.value === 'General Tech Foundations') {
+        trackSelect.value = currentSelectedTrackName || 'AI Automation';
+      }
+    }
+
+    function openRegistrationModal(programName, trackName) {
+      const step1 = document.getElementById('reg-step-1');
+      const step2 = document.getElementById('reg-step-2');
+      const step3 = document.getElementById('reg-step-3');
+      const stepLabel = document.getElementById('reg-step-label');
+      const errBox = document.getElementById('reg-error');
+
+      if (step1) step1.classList.remove('hidden');
+      if (step2) step2.classList.add('hidden');
+      if (step3) step3.classList.add('hidden');
+      if (stepLabel) stepLabel.textContent = 'STEP 1 OF 2';
+      if (errBox) errBox.classList.add('hidden');
+
+      const programSelect = document.getElementById('reg-program');
+      const trackSelect = document.getElementById('reg-track');
+
+      if (programSelect && programName) {
+        programSelect.value = programName;
+      }
+      if (trackSelect && trackName) {
+        trackSelect.value = trackName;
+      }
+
+      openModal('registrationModal');
+    }
+
+    function goToRegStep2(event) {
+      event.preventDefault();
+
+      const name = document.getElementById('reg-name').value.trim();
+      const program = document.getElementById('reg-program').value;
+      const track = document.getElementById('reg-track').value;
+
+      document.getElementById('summary-name').textContent = name;
+      document.getElementById('summary-program').textContent = program;
+      document.getElementById('summary-track').textContent = track;
+
+      document.getElementById('reg-step-1').classList.add('hidden');
+      document.getElementById('reg-step-2').classList.remove('hidden');
+      document.getElementById('reg-step-label').textContent = 'STEP 2 OF 2';
+    }
+
+    function backToRegStep1() {
+      document.getElementById('reg-step-2').classList.add('hidden');
+      document.getElementById('reg-step-1').classList.remove('hidden');
+      document.getElementById('reg-step-label').textContent = 'STEP 1 OF 2';
+    }
+
+    // -----------------------------------------------------------------------
+    // 8. LIVE WEB3FORMS SUBMISSION HANDLERS (ALL ASYNC)
+    // -----------------------------------------------------------------------
+    async function postToWeb3Forms(payloadObj) {
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          from_name: 'Iterate Tech Academy Website',
+          ...payloadObj
+        })
+      });
+
+      const data = await response.json();
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || 'Unable to submit form right now. Please try again.');
+      }
+      return data;
+    }
+
+    async function submitStudentRegistration() {
+      const submitBtn = document.getElementById('reg-submit-btn');
+      const errorBox = document.getElementById('reg-error');
+
+      const program = document.getElementById('reg-program').value;
+      const track = document.getElementById('reg-track').value;
+      const name = document.getElementById('reg-name').value.trim();
+      const email = document.getElementById('reg-email').value.trim();
+      const phone = document.getElementById('reg-phone').value.trim();
+      const skillLevel = document.getElementById('reg-level').value;
+      const goal = document.getElementById('reg-goal').value.trim() || 'Not specified';
+
+      if (errorBox) errorBox.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span><span>Submitting Application...</span>';
+
+      try {
+        await postToWeb3Forms({
+          subject: `New Student Application — ${program} (${track})`,
+          replyto: email,
+          Program: program,
+          Selected_Track: track,
+          Full_Name: name,
+          Email: email,
+          WhatsApp_Phone: phone,
+          Skill_Level: skillLevel,
+          Learning_Goal: goal
+        });
+
+        document.getElementById('confirm-name').textContent = name;
+        document.getElementById('confirm-program').textContent = program;
+        document.getElementById('confirm-track').textContent = track;
+
+        document.getElementById('reg-step-2').classList.add('hidden');
+        document.getElementById('reg-step-3').classList.remove('hidden');
+        document.getElementById('reg-step-label').textContent = 'CONFIRMED';
+      } catch (err) {
+        if (errorBox) {
+          errorBox.textContent = err.message;
+          errorBox.classList.remove('hidden');
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Complete Application</span><span>→</span>';
+      }
+    }
+
+    async function submitPartnerForm(event) {
+      event.preventDefault();
+
+      const submitBtn = document.getElementById('partner-submit-btn');
+      const errorBox = document.getElementById('partner-error');
+
+      const org = document.getElementById('partner-org').value.trim();
+      const contact = document.getElementById('partner-contact').value.trim();
+      const email = document.getElementById('partner-email').value.trim();
+      const phone = document.getElementById('partner-phone').value.trim();
+      const type = document.getElementById('partner-type').value;
+      const message = document.getElementById('partner-message').value.trim();
+
+      if (errorBox) errorBox.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span><span>Sending Inquiry...</span>';
+
+      try {
+        await postToWeb3Forms({
+          subject: `New Ecosystem Partner Inquiry — ${org}`,
+          replyto: email,
+          Organization: org,
+          Contact_Person: contact,
+          Email: email,
+          WhatsApp_Phone: phone,
+          Partnership_Type: type,
+          Message: message
+        });
+
+        document.getElementById('partner-form').classList.add('hidden');
+        document.getElementById('partner-success').classList.remove('hidden');
+      } catch (err) {
+        if (errorBox) {
+          errorBox.textContent = err.message;
+          errorBox.classList.remove('hidden');
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Submit Partnership Inquiry</span><span>→</span>';
+      }
+    }
+
+    async function submitAgencyForm(event) {
+      event.preventDefault();
+
+      const submitBtn = document.getElementById('agency-submit-btn');
+      const errorBox = document.getElementById('agency-error');
+
+      const name = document.getElementById('agency-name').value.trim();
+      const brand = document.getElementById('agency-brand').value.trim();
+      const email = document.getElementById('agency-email').value.trim();
+      const phone = document.getElementById('agency-phone').value.trim();
+      const projectType = document.getElementById('agency-type').value;
+      const brief = document.getElementById('agency-brief').value.trim();
+
+      if (errorBox) errorBox.classList.add('hidden');
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span class="spinner"></span><span>Sending Brief...</span>';
+
+      try {
+        await postToWeb3Forms({
+          subject: `New Iteratech Web Build Inquiry — ${brand}`,
+          replyto: email,
+          Client_Name: name,
+          Brand_Name: brand,
+          Email: email,
+          WhatsApp_Phone: phone,
+          Project_Type: projectType,
+          Project_Brief: brief
+        });
+
+        document.getElementById('agency-form').classList.add('hidden');
+        document.getElementById('agency-success').classList.remove('hidden');
+      } catch (err) {
+        if (errorBox) {
+          errorBox.textContent = err.message;
+          errorBox.classList.remove('hidden');
+        }
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Send Project Brief to Iteratech</span><span>→</span>';
+      }
+    }
   </script>
 </body>
 </html>
